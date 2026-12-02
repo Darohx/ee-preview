@@ -425,6 +425,20 @@
     .footer-areas a:hover { color:#fff; }
     @media (max-width: 560px) { .footer-areas { line-height:1.4; } .footer-areas a { padding:6px 0; } }
     .mm-head { font-size:11px; font-weight:500; letter-spacing:1.5px; text-transform:uppercase; color:var(--brg); margin:14px 0 2px; }
+  
+    /* tap-to-call: header link, mobile menu link and mobile Call now bar */
+    .nav-call { font-family:'Inter',sans-serif; font-size:14px; font-weight:500; color:var(--brg,#1a4d2e); text-decoration:none; min-height:44px; display:inline-flex; align-items:center; padding:6px 0; white-space:nowrap; }
+    .nav-call:hover { color:var(--black,#111111); }
+    .mobile-menu .nav-call { color:var(--black,#111111); border-bottom:1px solid var(--border,rgba(0,0,0,0.1)); padding:10px 0; min-height:44px; }
+    .call-bar { display:none; }
+    @media (max-width: 900px) {
+      .call-bar { display:flex; position:fixed; left:0; right:0; bottom:0; z-index:90; background:var(--brg,#1a4d2e); padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px)); box-shadow:0 -1px 3px rgba(0,0,0,0.08), 0 -4px 16px rgba(0,0,0,0.04); justify-content:center; }
+      .call-bar .btn { display:inline-flex; align-items:center; justify-content:center; gap:8px; width:100%; max-width:1100px; min-height:44px; padding:12px 24px; border-radius:var(--radius,8px); background:#fff; color:var(--brg,#1a4d2e); font-family:'Inter',sans-serif; font-size:14px; font-weight:500; text-decoration:none; border:none; }
+      .call-bar .btn:hover { background:var(--brg-light,#e8f2ec); }
+      body { padding-bottom:calc(64px + env(safe-area-inset-bottom,0px)); }
+    }
+    /* fix: footer bottom row overflowed the page at 901-1100px (existing nowrap rule) */
+    @media (min-width: 901px) and (max-width: 1100px) { .footer-bottom { flex-wrap:wrap; } .footer-bottom p, .footer-bottom .footer-twr { white-space:normal; } }
   </style>
 </head>
 <body>
@@ -440,6 +454,7 @@
         <button type="button" class="dd-btn" aria-expanded="false" aria-controls="dd-areas">Where We Work <span class="dd-caret" aria-hidden="true">▾</span></button>
         <ul class="dropdown" id="dd-areas"><li><a href="../embroidery-derby/">Derby</a></li></ul>
       </div>
+      <a class="nav-call" href="tel:07944915880">07944 915880</a>
       <a href="#quote" class="btn btn-primary" style="padding:9px 18px;">Get a quote</a>
     </div>
     <button type="button" class="hamburger" aria-label="Menu" aria-expanded="false" aria-controls="mm"><span></span><span></span><span></span></button>
@@ -449,6 +464,7 @@
     <ul><li><a href="../workwear/">Workwear</a></li><li><a href="../schoolwear/">Schoolwear</a></li><li><a href="../sports-teamwear/">Sports &amp; Teamwear</a></li><li><a href="../personalisation/">Personalisation</a></li></ul>
     <p class="mm-head">Where We Work</p>
     <ul><li><a href="../embroidery-derby/">Derby</a></li></ul>
+    <a class="nav-call" href="tel:07944915880">Call 07944 915880</a>
     <a href="#quote" class="btn btn-primary">Get a free quote</a>
   </div>
 </nav>
@@ -458,48 +474,91 @@
     <p class="eyebrow">Embroidery Nottingham</p>
     <h1 class="section-title">Embroidery for Nottingham businesses, from workwear to custom kit</h1>
     <p class="reviews-line" style="text-align:left;"><strong style="color:var(--brg);">★★★★★</strong> Rated 5.0 on Google from 8 reviews</p>
-    <p class="section-sub" style="max-width:720px;margin-top:14px;">Eaton | Embroidery embroiders workwear for Nottingham businesses from our base in Chellaston, Derby. We supply the garments and the embroidery as one package, or stitch your logo onto garments you already have, then ship the finished order to you or have it ready to collect in Chellaston. We do not have premises in Nottingham, so every order is quoted, proofed and stitched in Derby.</p>
+    <p class="section-sub" style="max-width:720px;margin-top:14px;">Eaton | Embroidery provides embroidered workwear and custom embroidery for Nottingham businesses, from our base in Chellaston, Derby. We stitch your logo onto polo shirts, sweatshirts, fleeces, hoodies, softshells, jackets and hi-vis, with no minimum order, a digital proof before anything is stitched, and finished orders shipped to you or collected in Chellaston. We have no premises in Nottingham, so every order is quoted, proofed and stitched in Derby.</p>
+    <div class="hero-btns" style="margin-top:22px;"><a href="#quote" class="btn btn-primary">Get a workwear quote</a></div>
+  </div>
+</section>
+<section class="case">
+  <div class="container">
+    <h2 class="section-title" style="font-size:clamp(22px,3vw,30px);">Why Nottingham businesses order from us without visiting</h2>
+    <p class="section-sub" style="max-width:720px;margin-top:14px;">Nottingham is the biggest city in the East Midlands, with a mix of offices, venues, studios, shops, hospitals, universities and trades. Large employers there usually have their own uniform suppliers. We are a better fit for the independent businesses and smaller teams around them, who want good-looking kit without a big minimum order.</p>
+    <p class="section-sub" style="max-width:720px;margin-top:14px;">Our whole process works at a distance, so you do not need to visit Derby:</p>
     <div class="service-bullets" style="max-width:720px;margin-top:18px;">
-      <div class="service-bullet">Polo shirts, sweatshirts, fleeces, hoodies, softshells, jackets and hi-vis</div>
-      <div class="service-bullet">No minimum order, with volume discounts from 25 items</div>
-      <div class="service-bullet">Logo digitising free for the first logo on every order</div>
-      <div class="service-bullet">A digital proof before anything is stitched</div>
-      <div class="service-bullet">Shipped to you, or collected in Chellaston</div>
+      <div class="service-bullet"><span><strong>Quote by form, email or phone.</strong> Tell us the garment, quantity and where the logo goes.</span></div>
+      <div class="service-bullet"><span><strong>Proof on screen.</strong> We digitise your logo and send a digital proof to check the size, position and thread colours.</span></div>
+      <div class="service-bullet"><span><strong>Delivered to you.</strong> We ship the finished order to Nottingham, or you can collect it from us in Chellaston if that suits you better.</span></div>
     </div>
-    <a href="#quote" class="btn btn-primary">Get a workwear quote</a>
   </div>
 </section>
 <section class="case">
   <div class="container">
     <h2 class="section-title" style="font-size:clamp(22px,3vw,30px);">Embroidered workwear for Nottingham teams</h2>
-    <p class="section-sub" style="max-width:720px;margin-top:14px;">Most of our work is branded workwear: polo shirts and sweatshirts for staff, fleeces and softshells for outdoor work, and hi-vis for site teams. Garments are sourced at trade prices, so one quote covers the kit and the stitching. If your team already has uniforms, send them to us and we will embroider those instead.</p>
-    <p class="section-sub" style="max-width:720px;margin-top:14px;">Logos can sit on the left or right chest, a sleeve, the back panel or a cap front. Larger designs and extra positions are quoted as separate items, and you see the full quote before any work starts. Once your logo is digitised it is kept on file, and repeat orders are remembered, so topping up kit for new starters is quick. The full range is on our <a href="../workwear/" style="color:var(--brg);font-weight:500;">embroidered workwear page</a>.</p>
+    <p class="section-sub" style="max-width:720px;margin-top:14px;">Most of our work is branded workwear. Here is how it usually fits the kinds of business you find in Nottingham. These are the teams the service suits, not claims about past customers:</p>
+    <div class="service-bullets" style="max-width:720px;margin-top:18px;">
+      <div class="service-bullet"><span><strong>Offices and professional firms:</strong> polo shirts and softshells for staff who meet clients, with a small, neat left-chest logo.</span></div>
+      <div class="service-bullet"><span><strong>Cafes, bars, restaurants and venues:</strong> matching polos and sweatshirts so staff are easy to spot, plus caps with the logo on the front.</span></div>
+      <div class="service-bullet"><span><strong>Creative studios, start-ups and tech teams:</strong> hoodies and sweatshirts with a company logo, ordered in small batches as the team grows.</span></div>
+      <div class="service-bullet"><span><strong>Trades, builders and contractors:</strong> fleeces and softshells for cold mornings, jackets for outdoor work, and hi-vis for sites.</span></div>
+      <div class="service-bullet"><span><strong>Shops and independents:</strong> one consistent look across a handful of staff, from a single order.</span></div>
+    </div>
+    <p class="section-sub" style="max-width:720px;margin-top:14px;">Garments are sourced at trade prices, so one quote covers the kit and the stitching. If your team already has uniforms, send them to us and we will embroider those instead.</p>
+    <p class="section-sub" style="max-width:720px;margin-top:14px;">Logos can sit on the left or right chest, a sleeve, the back panel or a cap front. A small chest logo and a large back design are quoted as different jobs, and you see the full quote before any work starts. Once your logo is digitised it is kept on file, and repeat orders are remembered, so adding a new starter later is quick. The full range is on our <a href="../workwear/" style="color:var(--brg);font-weight:500;">embroidered workwear page</a>.</p>
   </div>
 </section>
 <section class="case">
   <div class="container">
-    <p class="eyebrow">Examples of our work</p>
-    <h2 class="section-title" style="font-size:clamp(22px,3vw,30px);">Custom and personalised embroidery</h2>
-    <p class="section-sub" style="max-width:720px;margin-top:14px;">Workwear is not the only thing we stitch. The photos below are examples of our custom work, and the same service is open to customers in Nottingham.</p>
-    <div class="case-grid"><figure><img src="../images/embroidered-caps-navy-stone-lighthouse-design.jpg" srcset="../images/embroidered-caps-navy-stone-lighthouse-design-480.jpg 480w, ../images/embroidered-caps-navy-stone-lighthouse-design.jpg 1000w" sizes="(max-width: 560px) 50vw, 340px" width="1000" height="817" alt="Lighthouse design embroidered on caps in navy and stone, an example of custom work by Eaton | Embroidery" loading="lazy" decoding="async"></figure><figure><img src="../images/black-hoodie-wolf-logo-embroidery-machine.jpg" srcset="../images/black-hoodie-wolf-logo-embroidery-machine-480.jpg 480w, ../images/black-hoodie-wolf-logo-embroidery-machine.jpg 590w" sizes="(max-width: 560px) 50vw, 340px" width="590" height="919" alt="Wolf logo being embroidered onto a black hoodie on a Barudan embroidery machine at Eaton | Embroidery" loading="lazy" decoding="async"></figure></div>
-    <p class="section-sub" style="max-width:720px;margin-top:14px;">Caps in navy and stone with a lighthouse design on the front, and a wolf logo being stitched onto a black hoodie on our Barudan machine, show the range we handle. Names, monograms and one-off gifts are available through our <a href="../personalisation/" style="color:var(--brg);font-weight:500;">personalisation</a> service, with single items welcome. Clubs can order training wear and hoodies through <a href="../sports-teamwear/" style="color:var(--brg);font-weight:500;">sports and teamwear</a>, and schools can order staff uniforms and leavers' hoodies through <a href="../schoolwear/" style="color:var(--brg);font-weight:500;">schoolwear</a>.</p>
+    <h2 class="section-title" style="font-size:clamp(22px,3vw,30px);">Examples of our work</h2>
+    <p class="section-sub" style="max-width:720px;margin-top:14px;">Workwear is not the only thing we stitch. These are real jobs, shown as examples of what we can do. The same service is open to Nottingham customers.</p>
+    <div class="case-grid"><figure><img src="../images/vanguard-vending-group-logo-embroidery-hoop.jpg" srcset="../images/vanguard-vending-group-logo-embroidery-hoop-480.jpg 480w, ../images/vanguard-vending-group-logo-embroidery-hoop.jpg 1000w" sizes="(max-width: 560px) 50vw, 340px" width="1000" height="954" alt="Vanguard Vending Group logo being embroidered in a blue hoop on an embroidery machine at Eaton | Embroidery" loading="lazy" decoding="async"></figure><figure><img src="../images/embroidered-caps-navy-stone-lighthouse-design.jpg" srcset="../images/embroidered-caps-navy-stone-lighthouse-design-480.jpg 480w, ../images/embroidered-caps-navy-stone-lighthouse-design.jpg 1000w" sizes="(max-width: 560px) 50vw, 340px" width="1000" height="817" alt="Lighthouse design embroidered on caps in navy and stone, an example of custom work by Eaton | Embroidery" loading="lazy" decoding="async"></figure><figure><img src="../images/black-hoodie-wolf-logo-embroidery-machine.jpg" srcset="../images/black-hoodie-wolf-logo-embroidery-machine-480.jpg 480w, ../images/black-hoodie-wolf-logo-embroidery-machine.jpg 590w" sizes="(max-width: 560px) 50vw, 340px" width="590" height="919" alt="Wolf logo being embroidered onto a black hoodie on a Barudan embroidery machine at Eaton | Embroidery" loading="lazy" decoding="async"></figure><figure><img src="../images/long-eaton-invaders-logo-embroidery-hoops.jpg" srcset="../images/long-eaton-invaders-logo-embroidery-hoops-480.jpg 480w, ../images/long-eaton-invaders-logo-embroidery-hoops.jpg 816w" sizes="(max-width: 560px) 50vw, 340px" width="816" height="932" alt="Long Eaton Invaders logo embroidered in red, blue and white on white and black garments in two hoops, a past job by Eaton | Embroidery" loading="lazy" decoding="async"></figure><figure><img src="../images/barudan-machine-stitching-red-logo-black-garment.jpg" srcset="../images/barudan-machine-stitching-red-logo-black-garment-480.jpg 480w, ../images/barudan-machine-stitching-red-logo-black-garment.jpg 814w" sizes="(max-width: 560px) 50vw, 340px" width="814" height="504" alt="Barudan embroidery machine at Eaton | Embroidery stitching a red and white Long Eaton Invaders logo onto a black garment" loading="lazy" decoding="async"></figure></div>
+    <div class="service-bullets" style="max-width:720px;margin-top:18px;">
+      <div class="service-bullet"><span><strong>Business logo:</strong> the Vanguard Vending Group logo being stitched in the hoop on our embroidery machine.</span></div>
+      <div class="service-bullet"><span><strong>Caps and hoodies:</strong> caps in navy and stone with a lighthouse design on the front, and a wolf logo being stitched onto a black hoodie on our Barudan embroidery machine, show the range of custom work we handle.</span></div>
+      <div class="service-bullet"><span><strong>Club kit:</strong> polos, t-shirts and hoodies made for Long Eaton Invaders, a former speedway team, with the club logo stitched on white and black garments.</span></div>
+      <div class="service-bullet"><span><strong>Office polos:</strong> polo shirts for the management team at Moda Interiors, a Derby business.</span></div>
+      <div class="service-bullet"><span><strong>Beyond clothing:</strong> for Mend on the Move, a Derby business, we embroidered their client's logo onto sweat pads for upholstered gym equipment. If your branding goes on something other than a garment, ask us whether it can be stitched.</span></div>
+    </div>
+    <p class="section-sub" style="max-width:720px;margin-top:14px;">More jobs for local businesses are on our <a href="../embroidery-derby/" style="color:var(--brg);font-weight:500;">Derby embroidery page</a>.</p>
   </div>
 </section>
 <section class="case">
   <div class="container">
-    <h2 class="section-title" style="font-size:clamp(22px,3vw,30px);">How Nottingham orders work</h2>
-    <p class="section-sub" style="max-width:720px;margin-top:14px;">Tell us the garment, the quantity and where the logo should go, and send the artwork through our <a href="../#quote" style="color:var(--brg);font-weight:500;">quote form</a> or by email. We aim to come back with a quote within 24 hours, Monday to Friday. We digitise your logo, free for the first logo on every order, and send a digital proof so you can check the size, position and thread colours before anything is stitched.</p>
-    <p class="section-sub" style="max-width:720px;margin-top:14px;">Finished orders are shipped to your door in Nottingham, or you can collect them from us in Chellaston, Derby, if that suits you better. You can see jobs we have done for Derby businesses on our <a href="../embroidery-derby/" style="color:var(--brg);font-weight:500;">Derby embroidery page</a>.</p>
+    <h2 class="section-title" style="font-size:clamp(22px,3vw,30px);">Clubs, schools and personalised orders</h2>
+    <p class="section-sub" style="max-width:720px;margin-top:14px;">The same service covers <a href="../sports-teamwear/" style="color:var(--brg);font-weight:500;">sports and teamwear</a> for clubs, such as training wear and hoodies, <a href="../schoolwear/" style="color:var(--brg);font-weight:500;">schoolwear</a> for schools, such as staff uniforms and leavers' hoodies, and <a href="../personalisation/" style="color:var(--brg);font-weight:500;">personalisation</a> with names, monograms and one-off gifts. Single items are welcome.</p>
   </div>
 </section>
 <section class="case">
   <div class="container">
-    <h2 class="section-title" style="font-size:clamp(22px,3vw,30px);">Common questions</h2>
-    <p class="section-sub" style="max-width:720px;margin-top:14px;"><strong style="color:var(--black);font-weight:600;">Do you have a minimum order?</strong><br>No. Single items are welcome, and volume discounts apply from 25 items.</p>
-    <p class="section-sub" style="max-width:720px;margin-top:14px;"><strong style="color:var(--black);font-weight:600;">Can you embroider garments we already own?</strong><br>Yes. Send them to us and we will stitch your logo onto them, or we can supply new garments at trade prices.</p>
+    <h2 class="section-title" style="font-size:clamp(22px,3vw,30px);">How a Nottingham order works, step by step</h2>
+    <ol class="section-sub" style="max-width:720px;margin-top:14px;padding-left:22px;">
+      <li style="margin-bottom:8px;"><strong>Tell us what you need.</strong> Garment, quantity, logo and where it should go, through our <a href="../#quote" style="color:var(--brg);font-weight:500;">quote form</a> or by email.</li>
+      <li style="margin-bottom:8px;"><strong>Get your quote.</strong> We aim to reply within 24 hours, Monday to Friday, with the full price and no hidden fees.</li>
+      <li style="margin-bottom:8px;"><strong>Approve the proof.</strong> We digitise your logo, free for the first logo on every order, and send a digital proof.</li>
+      <li style="margin-bottom:8px;"><strong>We stitch it in Chellaston.</strong> Garments at trade prices, or yours.</li>
+      <li style="margin-bottom:8px;"><strong>Delivery or collection.</strong> We ship to your address in Nottingham, or you collect in Chellaston. Any delivery charge or timescale is confirmed in your quote.</li>
+    </ol>
+  </div>
+</section>
+<section class="case">
+  <div class="container">
+    <h2 class="section-title" style="font-size:clamp(22px,3vw,30px);">Frequently asked questions</h2>
+    <p class="section-sub" style="max-width:720px;margin-top:14px;"><strong style="color:var(--black);font-weight:600;">Do you have premises in Nottingham?</strong><br>No. We are based in Chellaston, Derby. Every order is quoted, proofed and stitched in Derby, then shipped to you or collected.</p>
     <p class="section-sub" style="max-width:720px;margin-top:14px;"><strong style="color:var(--black);font-weight:600;">Do I need to visit you in Derby?</strong><br>No. Quotes and proofs are handled remotely, and finished orders can be shipped to Nottingham.</p>
-    <p class="section-sub" style="max-width:720px;margin-top:14px;"><strong style="color:var(--black);font-weight:600;">When are you open?</strong><br>Monday to Friday, 08:00 to 18:00. Eaton | Embroidery is rated 5.0 on Google from 8 reviews, recorded on 23/11/2026.</p>
-    <p class="section-sub" style="max-width:720px;margin-top:14px;">For a quote, use our <a href="../#quote" style="color:var(--brg);font-weight:500;">quote form</a>, email <a href="mailto:eaton.embroidery@gmail.com" style="color:var(--brg);font-weight:500;">eaton.embroidery@gmail.com</a> or call <a href="tel:07944915880" style="color:var(--brg);font-weight:500;">07944 915880</a>.</p>
+    <p class="section-sub" style="max-width:720px;margin-top:14px;"><strong style="color:var(--black);font-weight:600;">Is there a minimum order?</strong><br>No. Single items are welcome, and volume discounts apply from 25 items.</p>
+    <p class="section-sub" style="max-width:720px;margin-top:14px;"><strong style="color:var(--black);font-weight:600;">Can you embroider garments we already own?</strong><br>Yes. Send them to us and we will stitch your logo onto them, or we can supply new garments at trade prices.</p>
+    <p class="section-sub" style="max-width:720px;margin-top:14px;"><strong style="color:var(--black);font-weight:600;">Do you charge to set up my logo?</strong><br>Digitising is free for the first logo on every order. We send a digital proof before anything is stitched.</p>
+    <p class="section-sub" style="max-width:720px;margin-top:14px;"><strong style="color:var(--black);font-weight:600;">Can you embroider hi-vis for a Nottingham building or trade team?</strong><br>Yes. We embroider hi-vis as well as polos, sweatshirts, fleeces, hoodies, softshells and jackets. If your site has rules about hi-vis branding, tell us and we will plan the logo position around them.</p>
+    <p class="section-sub" style="max-width:720px;margin-top:14px;"><strong style="color:var(--black);font-weight:600;">Can you do small batches for a start-up or a growing team?</strong><br>Yes. There is no minimum order, your logo stays on file, and repeat orders are remembered, so you can add garments as people join.</p>
+    <p class="section-sub" style="max-width:720px;margin-top:14px;"><strong style="color:var(--black);font-weight:600;">Can you embroider something that is not clothing?</strong><br>Sometimes. We have embroidered sweat pads for gym equipment. Tell us what you have in mind and we will say whether it can be done.</p>
+    <p class="section-sub" style="max-width:720px;margin-top:14px;"><strong style="color:var(--black);font-weight:600;">How do I collect my order if I would rather not wait for delivery?</strong><br>You can collect from us in Chellaston, Derby. We will confirm the collection details when your order is ready.</p>
+    <p class="section-sub" style="max-width:720px;margin-top:14px;"><strong style="color:var(--black);font-weight:600;">When are you open?</strong><br>Monday to Friday, 08:00 to 18:00.</p>
+  </div>
+</section>
+<section class="case">
+  <div class="container">
+    <h2 class="section-title" style="font-size:clamp(22px,3vw,30px);">Reviews and contact</h2>
+    <p class="section-sub" style="max-width:720px;margin-top:14px;">Eaton | Embroidery is rated 5.0 on Google from 8 reviews.</p>
+    <p class="section-sub" style="max-width:720px;margin-top:14px;"><strong>For a quote,</strong> use our <a href="../#quote" style="color:var(--brg);font-weight:500;">quote form</a>, email <a href="mailto:eaton.embroidery@gmail.com" style="color:var(--brg);font-weight:500;">eaton.embroidery@gmail.com</a> or call <a href="tel:07944915880" style="color:var(--brg);font-weight:500;">07944 915880</a>.</p>
+    <p class="section-sub" style="max-width:720px;margin-top:14px;">Eaton | Embroidery, Chellaston, Derby, Derbyshire</p>
   </div>
 </section>
 <section class="related">
@@ -670,7 +729,7 @@
         <p>Embroidered workwear, schoolwear, sports teamwear and personalised garments. Based in Chellaston, Derby, serving Derby, Nottingham and Burton upon Trent. We supply the garments and the embroidery.</p>
       </div>
       <div class="footer-col"><h2 class="fh">Services</h2><ul><li><a href="../workwear/">Workwear</a></li><li><a href="../schoolwear/">Schoolwear</a></li><li><a href="../sports-teamwear/">Sports &amp; Teamwear</a></li><li><a href="../personalisation/">Personalisation</a></li></ul></div>
-      <div class="footer-col"><h2 class="fh">Areas we serve</h2><ul><li><a href="../embroidery-derby/">Derby</a></li><li><a href="../embroidery-derby/#areas">Nottingham</a></li><li><a href="../embroidery-derby/#areas">Burton upon Trent</a></li></ul></div>
+      <div class="footer-col"><h2 class="fh">Areas we serve</h2><ul><li><a href="../embroidery-derby/">Derby</a></li><li><a href="../embroidery-nottingham/">Nottingham</a></li><li><a href="../embroidery-burton-upon-trent/">Burton upon Trent</a></li></ul></div>
       <div class="footer-col"><h2 class="fh">Get in touch</h2><ul><li><a href="#quote">Get a quote</a></li><li><a href="mailto:eaton.embroidery@gmail.com">eaton.embroidery@gmail.com</a></li></ul></div>
     </div>
     <p class="footer-areas">Areas we cover: <a href="../embroidery-allenton/">Allenton</a>, <a href="../embroidery-nottingham/">Nottingham</a>, <a href="../embroidery-burton-upon-trent/">Burton upon Trent</a></p>
@@ -794,6 +853,10 @@
   document.addEventListener('keydown',function(e){ if(e.key==='Escape'){ var f=document.activeElement, d=f&&f.closest('.has-dropdown'); closeAll(); if(d) d.querySelector('.dd-btn').focus(); if(mm.classList.contains('open')){ setMM(false); hb.focus(); } } });
 })();
 </script>
+<div class="call-bar" role="region" aria-label="Call Eaton | Embroidery">
+  <a class="btn" href="tel:07944915880">Call now — 07944 915880</a>
+</div>
+
 
 </body>
 </html>

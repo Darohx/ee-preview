@@ -4,16 +4,16 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="robots" content="noindex, nofollow">
-  <title>Embroidery Allenton | From Chellaston | Eaton Embroidery</title>
-  <meta name="description" content="Embroidery in Allenton from Eaton | Embroidery in Chellaston, about 2 miles away. Embroidery partner for Custom Clothing Derby. No minimum order, free proofs.">
+  <title>Embroidery Allenton | Workwear &amp; Teamwear | Eaton Embroidery</title>
+  <meta name="description" content="Embroidery in Allenton from Eaton | Embroidery in Chellaston, about 2 miles away. Workwear and teamwear, no minimum order, digital proof before stitching.">
   <link rel="canonical" href="https://eatonembroidery.com/embroidery-allenton/">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%276%27 fill=%27%231a4d2e%27/%3E%3Ctext x=%2716%27 y=%2723%27 font-family=%27Arial%27 font-weight=%27700%27 font-size=%2720%27 fill=%27white%27 text-anchor=%27middle%27%3EE%3C/text%3E%3C/svg%3E">
   <meta name="geo.region" content="GB-DBY">
   <meta name="geo.placename" content="Chellaston, Derby">
   <meta name="geo.position" content="52.87;-1.43">
   <meta name="ICBM" content="52.87, -1.43">
-  <meta property="og:title" content="Embroidery Allenton | From Chellaston | Eaton Embroidery">
-  <meta property="og:description" content="Embroidery in Allenton from Eaton | Embroidery in Chellaston, about 2 miles away. Embroidery partner for Custom Clothing Derby. No minimum order, free proofs.">
+  <meta property="og:title" content="Embroidery Allenton | Workwear &amp; Teamwear | Eaton Embroidery">
+  <meta property="og:description" content="Embroidery in Allenton from Eaton | Embroidery in Chellaston, about 2 miles away. Workwear and teamwear, no minimum order, digital proof before stitching.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://eatonembroidery.com/embroidery-allenton/">
   <meta property="og:locale" content="en_GB">
@@ -24,7 +24,7 @@
   "@type": "Service",
   "name": "Embroidery in Allenton",
   "serviceType": "Embroidery",
-  "description": "Embroidery in Allenton from Eaton | Embroidery in Chellaston, about 2 miles away. Embroidery partner for Custom Clothing Derby. No minimum order, free proofs.",
+  "description": "Embroidery in Allenton from Eaton | Embroidery in Chellaston, about 2 miles away. Workwear and teamwear, no minimum order, digital proof before stitching.",
   "url": "https://eatonembroidery.com/embroidery-allenton/",
   "provider": {
     "@type": "LocalBusiness",
@@ -429,6 +429,20 @@
     .footer-areas a:hover { color:#fff; }
     @media (max-width: 560px) { .footer-areas { line-height:1.4; } .footer-areas a { padding:6px 0; } }
     .mm-head { font-size:11px; font-weight:500; letter-spacing:1.5px; text-transform:uppercase; color:var(--brg); margin:14px 0 2px; }
+  
+    /* tap-to-call: header link, mobile menu link and mobile Call now bar */
+    .nav-call { font-family:'Inter',sans-serif; font-size:14px; font-weight:500; color:var(--brg,#1a4d2e); text-decoration:none; min-height:44px; display:inline-flex; align-items:center; padding:6px 0; white-space:nowrap; }
+    .nav-call:hover { color:var(--black,#111111); }
+    .mobile-menu .nav-call { color:var(--black,#111111); border-bottom:1px solid var(--border,rgba(0,0,0,0.1)); padding:10px 0; min-height:44px; }
+    .call-bar { display:none; }
+    @media (max-width: 900px) {
+      .call-bar { display:flex; position:fixed; left:0; right:0; bottom:0; z-index:90; background:var(--brg,#1a4d2e); padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px)); box-shadow:0 -1px 3px rgba(0,0,0,0.08), 0 -4px 16px rgba(0,0,0,0.04); justify-content:center; }
+      .call-bar .btn { display:inline-flex; align-items:center; justify-content:center; gap:8px; width:100%; max-width:1100px; min-height:44px; padding:12px 24px; border-radius:var(--radius,8px); background:#fff; color:var(--brg,#1a4d2e); font-family:'Inter',sans-serif; font-size:14px; font-weight:500; text-decoration:none; border:none; }
+      .call-bar .btn:hover { background:var(--brg-light,#e8f2ec); }
+      body { padding-bottom:calc(64px + env(safe-area-inset-bottom,0px)); }
+    }
+    /* fix: footer bottom row overflowed the page at 901-1100px (existing nowrap rule) */
+    @media (min-width: 901px) and (max-width: 1100px) { .footer-bottom { flex-wrap:wrap; } .footer-bottom p, .footer-bottom .footer-twr { white-space:normal; } }
   </style>
 </head>
 <body>
@@ -444,6 +458,7 @@
         <button type="button" class="dd-btn" aria-expanded="false" aria-controls="dd-areas">Where We Work <span class="dd-caret" aria-hidden="true">▾</span></button>
         <ul class="dropdown" id="dd-areas"><li><a href="../embroidery-derby/">Derby</a></li></ul>
       </div>
+      <a class="nav-call" href="tel:07944915880">07944 915880</a>
       <a href="#quote" class="btn btn-primary" style="padding:9px 18px;">Get a quote</a>
     </div>
     <button type="button" class="hamburger" aria-label="Menu" aria-expanded="false" aria-controls="mm"><span></span><span></span><span></span></button>
@@ -453,6 +468,7 @@
     <ul><li><a href="../workwear/">Workwear</a></li><li><a href="../schoolwear/">Schoolwear</a></li><li><a href="../sports-teamwear/">Sports &amp; Teamwear</a></li><li><a href="../personalisation/">Personalisation</a></li></ul>
     <p class="mm-head">Where We Work</p>
     <ul><li><a href="../embroidery-derby/">Derby</a></li></ul>
+    <a class="nav-call" href="tel:07944915880">Call 07944 915880</a>
     <a href="#quote" class="btn btn-primary">Get a free quote</a>
   </div>
 </nav>
@@ -462,56 +478,87 @@
     <p class="eyebrow">Embroidery Allenton</p>
     <h1 class="section-title">Embroidery in Allenton, from Chellaston</h1>
     <p class="reviews-line" style="text-align:left;"><strong style="color:var(--brg);">★★★★★</strong> Rated 5.0 on Google by local customers</p>
-    <p class="section-sub" style="max-width:720px;margin-top:14px;">Eaton | Embroidery is based in Chellaston, about two miles from Allenton. We embroider workwear, schoolwear, sports and teamwear and personalised garments for businesses and clubs in Allenton, and for neighbouring Alvaston, Osmaston and Sinfin. We do not have a shopfront in Allenton. The stitching is done in Chellaston, and finished orders can be shipped or collected there, a short trip from Allenton.</p>
-    <p class="section-sub" style="max-width:720px;margin-top:14px;">Allenton lies on the south side of Derby, a short drive north of Chellaston. Businesses and clubs here can have kit quoted, proofed and collected without a long journey across the city. We cover neighbouring Alvaston, Osmaston and Sinfin as part of the same Derby service.</p>
+    <p class="section-sub" style="max-width:720px;margin-top:14px;">Eaton | Embroidery provides embroidery for businesses, clubs and schools in Allenton, Derby, from our base in Chellaston, about two miles away. We stitch logos onto workwear, schoolwear, sports and teamwear and personalised garments, with no minimum order and a digital proof before anything is stitched.</p>
     <div class="hero-btns" style="margin-top:22px;"><a href="#quote" class="btn btn-primary">Get a free quote</a></div>
+    <p class="section-sub" style="max-width:720px;margin-top:14px;">We do not have a shopfront in Allenton. Your order is quoted and proofed with us remotely, stitched in Chellaston, then shipped to you or collected from us, which is a short trip from Allenton.</p>
   </div>
 </section>
 <section class="case">
   <div class="container">
-    <p class="eyebrow">Local work</p>
-    <h2 class="section-title" style="font-size:clamp(22px,3vw,30px);">Custom Clothing Derby</h2>
-    <p class="section-sub" style="max-width:720px;margin-top:14px;">We are the embroidery partner for Custom Clothing Derby, which is based on Ascot Drive in Allenton. Their navy and orange logo, shown on this page, is one of the designs we have stitched for them.</p>
+    <h2 class="section-title" style="font-size:clamp(22px,3vw,30px);">Why a Chellaston embroiderer suits Allenton businesses</h2>
+    <p class="section-sub" style="max-width:720px;margin-top:14px;">Allenton sits about three miles south of Derby city centre, between Osmaston, Alvaston and Shelton Lock, and Chellaston is the next stop south. That makes us the nearest embroidery service for a lot of Allenton, rather than a firm across the city or a national supplier you never meet.</p>
+    <p class="section-sub" style="max-width:720px;margin-top:14px;">In practice, you can ask questions before you commit, see the proof before anything is stitched, and collect finished kit from us in Chellaston if that is quicker than waiting for a parcel.</p>
+  </div>
+</section>
+<section class="case">
+  <div class="container">
+    <h2 class="section-title" style="font-size:clamp(22px,3vw,30px);">Who we embroider for around Allenton</h2>
+    <p class="section-sub" style="max-width:720px;margin-top:14px;">Allenton has one of the larger suburban shopping areas in Derby, with a market on Osmaston Road on Fridays and Saturdays. Shops, salons, barbers, cafes, takeaways and market traders all have staff who are better presented, and easier to spot, in matching kit. A polo shirt or sweatshirt with a small chest logo is usually all it takes.</p>
+    <p class="section-sub" style="max-width:720px;margin-top:14px;">Just beyond the shops, the area has working units and trade premises. Osmaston Park Industrial Estate is close by, and the Ascot Drive area has workshops and trade units. Garages, builders, electricians, joiners and small manufacturers need something tougher: fleeces and softshells for cold mornings, jackets for outdoor work and hi-vis for sites and yards.</p>
+    <p class="section-sub" style="max-width:720px;margin-top:14px;">Clubs and schools are part of the picture too. Local football, boxing, martial arts and community groups can have training tops and hoodies with the club crest, and schools can have staff polos and leavers' hoodies. Single items are welcome, so a new starter or one replacement hoodie is not a problem.</p>
+  </div>
+</section>
+<section class="case">
+  <div class="container">
+    <h2 class="section-title" style="font-size:clamp(22px,3vw,30px);">Local work: Custom Clothing Derby, Ascot Drive</h2>
+    <p class="section-sub" style="max-width:720px;margin-top:14px;">We are the embroidery partner for Custom Clothing Derby, which is based on Ascot Drive in Allenton. Their navy and orange logo, shown on this page, is one of the designs we have stitched for them. It is a good example of how we work with a local firm: the logo is digitised once, kept on file, and used again each time they need more.</p>
     <div class="case-grid"><figure><img src="../images/custom-clothing-derby-logo-embroidered-allenton.jpg" srcset="../images/custom-clothing-derby-logo-embroidered-allenton-480.jpg 480w, ../images/custom-clothing-derby-logo-embroidered-allenton.jpg 543w" sizes="(max-width: 560px) 50vw, 340px" width="543" height="598" alt="Embroidery Allenton: Custom Clothing Derby logo in navy and orange, with a heat press and a needle, embroidered by Eaton | Embroidery" loading="lazy" decoding="async"></figure></div>
-    <p class="section-sub" style="max-width:720px;margin-top:14px;">If you need embroidered workwear or other kit for a local business, school or club, you can use the same service as the rest of Derby: a quote, a proof, then stitching from Chellaston. Once a logo is set up, it is kept on file, so adding or replacing kit later on is straightforward.</p>
+    <p class="section-sub" style="max-width:720px;margin-top:14px;">More of our work for Derby businesses, including hi-vis and polo shirts, is on our <a href="../embroidery-derby/" style="color:var(--brg);font-weight:500;">Derby embroidery page</a>.</p>
   </div>
 </section>
 <section class="case">
   <div class="container">
     <h2 class="section-title" style="font-size:clamp(22px,3vw,30px);">What we stitch</h2>
-    <p class="section-sub" style="max-width:720px;margin-top:14px;">We embroider polo shirts, sweatshirts, fleeces, hoodies, softshells, jackets and hi-vis. You can order the garment and the embroidery as one package, with garments sourced at trade prices, or send items you already have. Logo positions include left or right chest, sleeve, back panel or cap front. A small chest logo and a large back design are quoted as different jobs, and every order is quoted in full before we start, with no hidden fees.</p>
-    <p class="section-sub" style="max-width:720px;margin-top:14px;">There is no minimum order, so the service suits small local businesses as well as larger teams. Volume discounts apply from 25 items, and repeat orders are remembered so topping up kit later is straightforward.</p>
-    <p class="section-sub" style="max-width:720px;margin-top:14px;">School staff uniforms, PE kits and leavers' hoodies, club and martial arts kit, and personalised names or monograms are available as well. Single items are welcome. You can see the full workwear range on our <a href="../workwear/" style="color:var(--brg);font-weight:500;">embroidered workwear page</a>, more local jobs on our <a href="../embroidery-derby/" style="color:var(--brg);font-weight:500;">Derby embroidery page</a>, and our <a href="../schoolwear/" style="color:var(--brg);font-weight:500;">schoolwear</a>, <a href="../sports-teamwear/" style="color:var(--brg);font-weight:500;">sports and teamwear</a> and <a href="../personalisation/" style="color:var(--brg);font-weight:500;">personalisation</a> pages for those services.</p>
+    <p class="section-sub" style="max-width:720px;margin-top:14px;">We embroider polo shirts, sweatshirts, fleeces, hoodies, softshells, jackets and hi-vis. You can order the garments and the embroidery together, with garments sourced at trade prices, or send us items you already own.</p>
+    <p class="section-sub" style="max-width:720px;margin-top:14px;">Logos can go on the left or right chest, a sleeve, the back panel or the front of a cap. A few rules of thumb we use when we plan a job:</p>
+    <div class="service-bullets" style="max-width:720px;margin-top:18px;">
+      <div class="service-bullet"><span><strong>Customer-facing staff:</strong> a small left-chest logo looks neat and reads at conversation distance.</span></div>
+      <div class="service-bullet"><span><strong>Outdoor and site work:</strong> a larger back design is easier to read from further away, and a chest logo can sit on the front as well.</span></div>
+      <div class="service-bullet"><span><strong>Whole-team kit:</strong> pick one logo position for everybody, and add names or job titles on the sleeve or under the logo if you want them.</span></div>
+    </div>
+    <p class="section-sub" style="max-width:720px;margin-top:14px;">A small chest logo and a large back design are quoted as different jobs, and every order is quoted in full before we start, with no hidden fees. There is no minimum order. Volume discounts apply from 25 items, and repeat orders are remembered, so topping up kit later is straightforward. Our full range is on the <a href="../workwear/" style="color:var(--brg);font-weight:500;">embroidered workwear page</a>.</p>
   </div>
 </section>
 <section class="case">
   <div class="container">
-    <h2 class="section-title" style="font-size:clamp(22px,3vw,30px);">How an order works</h2>
-    <p class="section-sub" style="max-width:720px;margin-top:14px;">Send us the garment type, your logo and the quantity through our <a href="../#quote" style="color:var(--brg);font-weight:500;">quote form</a>. We aim to come back with a quote within 24 hours, Monday to Friday. Logo digitising is free for the first logo on every order, and we send a digital proof before anything is stitched so you can check the detail, size and thread colours first.</p>
+    <h2 class="section-title" style="font-size:clamp(22px,3vw,30px);">How an order works, step by step</h2>
+    <ol class="section-sub" style="max-width:720px;margin-top:14px;padding-left:22px;">
+      <li style="margin-bottom:8px;"><strong>Tell us what you need.</strong> Send the garment type, your logo and the quantity through our <a href="../#quote" style="color:var(--brg);font-weight:500;">quote form</a>, or email or ring us.</li>
+      <li style="margin-bottom:8px;"><strong>Get your quote.</strong> We aim to reply within 24 hours, Monday to Friday, with the full price and no hidden fees.</li>
+      <li style="margin-bottom:8px;"><strong>Approve the proof.</strong> We digitise your logo, which is free for the first logo on every order, and send a digital proof so you can check the size, position and thread colours.</li>
+      <li style="margin-bottom:8px;"><strong>We stitch it in Chellaston.</strong> Garments are sourced at trade prices, or we use yours.</li>
+      <li style="margin-bottom:8px;"><strong>Collect or receive.</strong> Collect from us in Chellaston, or we ship it to you.</li>
+    </ol>
+  </div>
+</section>
+<section class="case">
+  <div class="container">
+    <h2 class="section-title" style="font-size:clamp(22px,3vw,30px);">Also covering Alvaston, Osmaston and Sinfin</h2>
+    <p class="section-sub" style="max-width:720px;margin-top:14px;">The same service covers the neighbouring areas. Alvaston is just to the east, along the A6. Osmaston lies to the north, and Sinfin to the west, with the Infinity Park business area about two miles from our base. Whether you are a business on one of those estates, a club in a community hall or a school, the process is the same as for Allenton.</p>
+  </div>
+</section>
+<section class="case">
+  <div class="container">
+    <h2 class="section-title" style="font-size:clamp(22px,3vw,30px);">Frequently asked questions</h2>
+    <p class="section-sub" style="max-width:720px;margin-top:14px;"><strong style="color:var(--black);font-weight:600;">Do you have a shop in Allenton?</strong><br>No. We are based in Chellaston, about two miles away, and we do not have a shopfront in Allenton. Orders are quoted and proofed remotely, stitched in Chellaston, then shipped or collected.</p>
+    <p class="section-sub" style="max-width:720px;margin-top:14px;"><strong style="color:var(--black);font-weight:600;">Is there a minimum order?</strong><br>No. Single items are welcome, so one polo for a new starter is fine. Volume discounts apply from 25 items.</p>
+    <p class="section-sub" style="max-width:720px;margin-top:14px;"><strong style="color:var(--black);font-weight:600;">Can I collect my order instead of having it posted?</strong><br>Yes. Local collection is available from Chellaston. We will confirm the collection details when your order is ready.</p>
+    <p class="section-sub" style="max-width:720px;margin-top:14px;"><strong style="color:var(--black);font-weight:600;">Can you embroider clothes we already own?</strong><br>Yes. Send us the garments and we will stitch your logo on, or we can supply new ones at trade prices.</p>
+    <p class="section-sub" style="max-width:720px;margin-top:14px;"><strong style="color:var(--black);font-weight:600;">Do you charge to set up my logo?</strong><br>Digitising is free for the first logo on every order. We send you a digital proof before anything is stitched.</p>
+    <p class="section-sub" style="max-width:720px;margin-top:14px;"><strong style="color:var(--black);font-weight:600;">How much will it cost?</strong><br>It depends on the garment, the quantity, the size of the logo and how many positions you want. A small chest logo and a large back design are quoted separately, and you see the full quote before any work starts.</p>
+    <p class="section-sub" style="max-width:720px;margin-top:14px;"><strong style="color:var(--black);font-weight:600;">How soon can I get a quote?</strong><br>We aim to reply within 24 hours, Monday to Friday. We are open Monday to Friday, 08:00 to 18:00.</p>
+    <p class="section-sub" style="max-width:720px;margin-top:14px;"><strong style="color:var(--black);font-weight:600;">Can you do kit for a club or school in Allenton?</strong><br>Yes. Our <a href="../sports-teamwear/" style="color:var(--brg);font-weight:500;">sports and teamwear</a> and <a href="../schoolwear/" style="color:var(--brg);font-weight:500;">schoolwear</a> services cover training wear, club hoodies, staff uniforms and leavers' hoodies.</p>
+    <p class="section-sub" style="max-width:720px;margin-top:14px;"><strong style="color:var(--black);font-weight:600;">Can you add names to the garments?</strong><br>Yes. Names and monograms are available through our <a href="../personalisation/" style="color:var(--brg);font-weight:500;">personalisation</a> service.</p>
   </div>
 </section>
 <section class="case">
   <div class="container">
     <h2 class="section-title" style="font-size:clamp(22px,3vw,30px);">Reviews and contact</h2>
-    <p class="section-sub" style="max-width:720px;margin-top:14px;">Eaton | Embroidery is rated 5.0 on Google from 8 reviews, recorded on 23/11/2026. We are open Monday to Friday, 08:00 to 18:00.</p>
-    <p class="section-sub" style="max-width:720px;margin-top:14px;">Get a no-obligation quote through our <a href="../#quote" style="color:var(--brg);font-weight:500;">quote form</a>, by email at <a href="mailto:eaton.embroidery@gmail.com" style="color:var(--brg);font-weight:500;">eaton.embroidery@gmail.com</a>, or by phone on <a href="tel:07944915880" style="color:var(--brg);font-weight:500;">07944 915880</a>.</p>
-    <p class="section-sub" style="max-width:720px;margin-top:14px;">Eaton | Embroidery<br>Chellaston, Derby<br>Derbyshire</p>
+    <p class="section-sub" style="max-width:720px;margin-top:14px;">Eaton | Embroidery is rated 5.0 on Google from 8 reviews.</p>
+    <p class="section-sub" style="max-width:720px;margin-top:14px;"><strong>Get a no-obligation quote.</strong> Use our <a href="../#quote" style="color:var(--brg);font-weight:500;">quote form</a>, email <a href="mailto:eaton.embroidery@gmail.com" style="color:var(--brg);font-weight:500;">eaton.embroidery@gmail.com</a> or call <a href="tel:07944915880" style="color:var(--brg);font-weight:500;">07944 915880</a>. Open Monday to Friday, 08:00 to 18:00.</p>
+    <p class="section-sub" style="max-width:720px;margin-top:14px;">Eaton | Embroidery, Chellaston, Derby, Derbyshire</p>
   </div>
 </section>
-<section class="coverage" id="areas">
-  <div class="container">
-    <p class="eyebrow">Where we work</p>
-    <h2 class="section-title">Derby, Nottingham and Burton upon Trent</h2>
-    <div class="coverage-grid">
-      <div class="coverage-card hub"><h3 style="font-size:14px;font-weight:600;color:var(--black);margin-bottom:4px;">📍 Chellaston, Derby</h3><p>Our base. Local collection available.</p></div>
-      <div class="coverage-card"><h3 style="font-size:14px;font-weight:600;color:var(--black);margin-bottom:4px;">Derby</h3><p>Workwear, schoolwear and teamwear across Derby.</p></div>
-      <div class="coverage-card"><h3 style="font-size:14px;font-weight:600;color:var(--black);margin-bottom:4px;">Nottingham</h3><p>Businesses, schools and clubs across Nottingham.</p></div>
-      <div class="coverage-card"><h3 style="font-size:14px;font-weight:600;color:var(--black);margin-bottom:4px;">Burton upon Trent</h3><p>Serving Burton upon Trent and nearby.</p></div>
-    </div>
-    <p class="section-sub" style="margin-top:20px;">Services: <a href="../workwear/" style="color:var(--brg)">workwear</a>, <a href="../schoolwear/" style="color:var(--brg)">schoolwear</a>, <a href="../sports-teamwear/" style="color:var(--brg)">sports &amp; teamwear</a>, <a href="../personalisation/" style="color:var(--brg)">personalisation</a>.</p>
-  </div>
-</section>
-
 <!-- ═══ HOW IT WORKS ══════════════════════════════════════════════════════════ -->
 <section class="process">
   <div class="container">
@@ -672,7 +719,7 @@
         <p>Embroidered workwear, schoolwear, sports teamwear and personalised garments. Based in Chellaston, Derby, serving Derby, Nottingham and Burton upon Trent. We supply the garments and the embroidery.</p>
       </div>
       <div class="footer-col"><h2 class="fh">Services</h2><ul><li><a href="../workwear/">Workwear</a></li><li><a href="../schoolwear/">Schoolwear</a></li><li><a href="../sports-teamwear/">Sports &amp; Teamwear</a></li><li><a href="../personalisation/">Personalisation</a></li></ul></div>
-      <div class="footer-col"><h2 class="fh">Areas we serve</h2><ul><li><a href="../embroidery-derby/">Derby</a></li><li><a href="../embroidery-derby/#areas">Nottingham</a></li><li><a href="../embroidery-derby/#areas">Burton upon Trent</a></li></ul></div>
+      <div class="footer-col"><h2 class="fh">Areas we serve</h2><ul><li><a href="../embroidery-derby/">Derby</a></li><li><a href="../embroidery-nottingham/">Nottingham</a></li><li><a href="../embroidery-burton-upon-trent/">Burton upon Trent</a></li></ul></div>
       <div class="footer-col"><h2 class="fh">Get in touch</h2><ul><li><a href="#quote">Get a quote</a></li><li><a href="mailto:eaton.embroidery@gmail.com">eaton.embroidery@gmail.com</a></li></ul></div>
     </div>
     <p class="footer-areas">Areas we cover: <a href="../embroidery-allenton/">Allenton</a>, <a href="../embroidery-nottingham/">Nottingham</a>, <a href="../embroidery-burton-upon-trent/">Burton upon Trent</a></p>
@@ -796,6 +843,10 @@
   document.addEventListener('keydown',function(e){ if(e.key==='Escape'){ var f=document.activeElement, d=f&&f.closest('.has-dropdown'); closeAll(); if(d) d.querySelector('.dd-btn').focus(); if(mm.classList.contains('open')){ setMM(false); hb.focus(); } } });
 })();
 </script>
+<div class="call-bar" role="region" aria-label="Call Eaton | Embroidery">
+  <a class="btn" href="tel:07944915880">Call now — 07944 915880</a>
+</div>
+
 
 </body>
 </html>

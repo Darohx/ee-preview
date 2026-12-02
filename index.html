@@ -413,6 +413,20 @@
     .footer-areas a:hover { color:#fff; }
     @media (max-width: 560px) { .footer-areas { line-height:1.4; } .footer-areas a { padding:6px 0; } }
     .mm-head { font-size:11px; font-weight:500; letter-spacing:1.5px; text-transform:uppercase; color:var(--brg); margin:14px 0 2px; }
+  
+    /* tap-to-call: header link, mobile menu link and mobile Call now bar */
+    .nav-call { font-family:'Inter',sans-serif; font-size:14px; font-weight:500; color:var(--brg,#1a4d2e); text-decoration:none; min-height:44px; display:inline-flex; align-items:center; padding:6px 0; white-space:nowrap; }
+    .nav-call:hover { color:var(--black,#111111); }
+    .mobile-menu .nav-call { color:var(--black,#111111); border-bottom:1px solid var(--border,rgba(0,0,0,0.1)); padding:10px 0; min-height:44px; }
+    .call-bar { display:none; }
+    @media (max-width: 900px) {
+      .call-bar { display:flex; position:fixed; left:0; right:0; bottom:0; z-index:90; background:var(--brg,#1a4d2e); padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px)); box-shadow:0 -1px 3px rgba(0,0,0,0.08), 0 -4px 16px rgba(0,0,0,0.04); justify-content:center; }
+      .call-bar .btn { display:inline-flex; align-items:center; justify-content:center; gap:8px; width:100%; max-width:1100px; min-height:44px; padding:12px 24px; border-radius:var(--radius,8px); background:#fff; color:var(--brg,#1a4d2e); font-family:'Inter',sans-serif; font-size:14px; font-weight:500; text-decoration:none; border:none; }
+      .call-bar .btn:hover { background:var(--brg-light,#e8f2ec); }
+      body { padding-bottom:calc(64px + env(safe-area-inset-bottom,0px)); }
+    }
+    /* fix: footer bottom row overflowed the page at 901-1100px (existing nowrap rule) */
+    @media (min-width: 901px) and (max-width: 1100px) { .footer-bottom { flex-wrap:wrap; } .footer-bottom p, .footer-bottom .footer-twr { white-space:normal; } }
   </style>
 </head>
 <body>
@@ -428,6 +442,7 @@
         <button type="button" class="dd-btn" aria-expanded="false" aria-controls="dd-areas">Where We Work <span class="dd-caret" aria-hidden="true">▾</span></button>
         <ul class="dropdown" id="dd-areas"><li><a href="embroidery-derby/">Derby</a></li></ul>
       </div>
+      <a class="nav-call" href="tel:07944915880">07944 915880</a>
       <a href="#quote" class="btn btn-primary" style="padding:9px 18px;">Get a quote</a>
     </div>
     <button type="button" class="hamburger" aria-label="Menu" aria-expanded="false" aria-controls="mm"><span></span><span></span><span></span></button>
@@ -437,6 +452,7 @@
     <ul><li><a href="workwear/">Workwear</a></li><li><a href="schoolwear/">Schoolwear</a></li><li><a href="sports-teamwear/">Sports &amp; Teamwear</a></li><li><a href="personalisation/">Personalisation</a></li></ul>
     <p class="mm-head">Where We Work</p>
     <ul><li><a href="embroidery-derby/">Derby</a></li></ul>
+    <a class="nav-call" href="tel:07944915880">Call 07944 915880</a>
     <a href="#quote" class="btn btn-primary">Get a free quote</a>
   </div>
 </nav>
@@ -682,7 +698,7 @@
         <p>Embroidered workwear, schoolwear, sports teamwear and personalised garments. Based in Chellaston, Derby, serving Derby, Nottingham and Burton upon Trent. We supply the garments and the embroidery.</p>
       </div>
       <div class="footer-col"><h2 class="fh">Services</h2><ul><li><a href="workwear/">Workwear</a></li><li><a href="schoolwear/">Schoolwear</a></li><li><a href="sports-teamwear/">Sports &amp; Teamwear</a></li><li><a href="personalisation/">Personalisation</a></li></ul></div>
-      <div class="footer-col"><h2 class="fh">Areas we serve</h2><ul><li><a href="embroidery-derby/">Derby</a></li><li><a href="embroidery-derby/#areas">Nottingham</a></li><li><a href="embroidery-derby/#areas">Burton upon Trent</a></li></ul></div>
+      <div class="footer-col"><h2 class="fh">Areas we serve</h2><ul><li><a href="embroidery-derby/">Derby</a></li><li><a href="embroidery-nottingham/">Nottingham</a></li><li><a href="embroidery-burton-upon-trent/">Burton upon Trent</a></li></ul></div>
       <div class="footer-col"><h2 class="fh">Get in touch</h2><ul><li><a href="#quote">Get a quote</a></li><li><a href="mailto:eaton.embroidery@gmail.com">eaton.embroidery@gmail.com</a></li></ul></div>
     </div>
     <p class="footer-areas">Areas we cover: <a href="embroidery-allenton/">Allenton</a>, <a href="embroidery-nottingham/">Nottingham</a>, <a href="embroidery-burton-upon-trent/">Burton upon Trent</a></p>
@@ -806,6 +822,10 @@
   document.addEventListener('keydown',function(e){ if(e.key==='Escape'){ var f=document.activeElement, d=f&&f.closest('.has-dropdown'); closeAll(); if(d) d.querySelector('.dd-btn').focus(); if(mm.classList.contains('open')){ setMM(false); hb.focus(); } } });
 })();
 </script>
+<div class="call-bar" role="region" aria-label="Call Eaton | Embroidery">
+  <a class="btn" href="tel:07944915880">Call now — 07944 915880</a>
+</div>
+
 
 </body>
 </html>

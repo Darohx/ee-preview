@@ -425,6 +425,20 @@
     .footer-areas a:hover { color:#fff; }
     @media (max-width: 560px) { .footer-areas { line-height:1.4; } .footer-areas a { padding:6px 0; } }
     .mm-head { font-size:11px; font-weight:500; letter-spacing:1.5px; text-transform:uppercase; color:var(--brg); margin:14px 0 2px; }
+  
+    /* tap-to-call: header link, mobile menu link and mobile Call now bar */
+    .nav-call { font-family:'Inter',sans-serif; font-size:14px; font-weight:500; color:var(--brg,#1a4d2e); text-decoration:none; min-height:44px; display:inline-flex; align-items:center; padding:6px 0; white-space:nowrap; }
+    .nav-call:hover { color:var(--black,#111111); }
+    .mobile-menu .nav-call { color:var(--black,#111111); border-bottom:1px solid var(--border,rgba(0,0,0,0.1)); padding:10px 0; min-height:44px; }
+    .call-bar { display:none; }
+    @media (max-width: 900px) {
+      .call-bar { display:flex; position:fixed; left:0; right:0; bottom:0; z-index:90; background:var(--brg,#1a4d2e); padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px)); box-shadow:0 -1px 3px rgba(0,0,0,0.08), 0 -4px 16px rgba(0,0,0,0.04); justify-content:center; }
+      .call-bar .btn { display:inline-flex; align-items:center; justify-content:center; gap:8px; width:100%; max-width:1100px; min-height:44px; padding:12px 24px; border-radius:var(--radius,8px); background:#fff; color:var(--brg,#1a4d2e); font-family:'Inter',sans-serif; font-size:14px; font-weight:500; text-decoration:none; border:none; }
+      .call-bar .btn:hover { background:var(--brg-light,#e8f2ec); }
+      body { padding-bottom:calc(64px + env(safe-area-inset-bottom,0px)); }
+    }
+    /* fix: footer bottom row overflowed the page at 901-1100px (existing nowrap rule) */
+    @media (min-width: 901px) and (max-width: 1100px) { .footer-bottom { flex-wrap:wrap; } .footer-bottom p, .footer-bottom .footer-twr { white-space:normal; } }
   </style>
 </head>
 <body>
@@ -440,6 +454,7 @@
         <button type="button" class="dd-btn" aria-expanded="false" aria-controls="dd-areas">Where We Work <span class="dd-caret" aria-hidden="true">▾</span></button>
         <ul class="dropdown" id="dd-areas"><li><a href="../embroidery-derby/">Derby</a></li></ul>
       </div>
+      <a class="nav-call" href="tel:07944915880">07944 915880</a>
       <a href="#quote" class="btn btn-primary" style="padding:9px 18px;">Get a quote</a>
     </div>
     <button type="button" class="hamburger" aria-label="Menu" aria-expanded="false" aria-controls="mm"><span></span><span></span><span></span></button>
@@ -449,6 +464,7 @@
     <ul><li><a href="../workwear/">Workwear</a></li><li><a href="../schoolwear/">Schoolwear</a></li><li><a href="../sports-teamwear/">Sports &amp; Teamwear</a></li><li><a href="../personalisation/">Personalisation</a></li></ul>
     <p class="mm-head">Where We Work</p>
     <ul><li><a href="../embroidery-derby/">Derby</a></li></ul>
+    <a class="nav-call" href="tel:07944915880">Call 07944 915880</a>
     <a href="#quote" class="btn btn-primary">Get a free quote</a>
   </div>
 </nav>
@@ -458,40 +474,100 @@
     <div class="service-inner">
       <div class="service-content">
         <p class="eyebrow">Embroidery Burton upon Trent</p>
-        <h1 class="section-title">Embroidery for Burton upon Trent workplaces and teams</h1>
-        <p class="section-sub">Eaton | Embroidery stitches logos onto workwear for employers in Burton upon Trent. We are based in Chellaston, Derby, and have no premises in Burton, so orders are quoted and proofed remotely, stitched in Chellaston, then shipped to you or collected from us.</p>
+        <h1 class="section-title">Embroidery in Burton upon Trent: workwear for local employers and teams</h1>
+        <p class="section-sub">Eaton | Embroidery provides embroidered workwear for employers and teams in Burton upon Trent, from our base in Chellaston, Derby. We stitch your logo onto polo shirts, sweatshirts, fleeces, softshells, jackets and hi-vis, with no minimum order and a digital proof before anything is stitched. We have no premises in Burton upon Trent, so orders are quoted and proofed remotely, stitched in Chellaston, then shipped to you or collected from us.</p>
         <a href="#quote" class="btn btn-primary">Get a workwear quote</a>
       </div>
       <div class="service-image">
         <img src="../images/workwear-polo.jpg" srcset="../images/workwear-polo-640.jpg 640w, ../images/workwear-polo.jpg 1100w" sizes="(max-width: 900px) 100vw, 520px" width="1100" height="1049" fetchpriority="high" alt="Embroidered workwear polo shirt with a chest logo, stitched by Eaton | Embroidery" style="width:100%;height:100%;object-fit:cover;">
       </div>
     </div>
-    <div class="fade-in" style="margin-top:36px;">
-      <h2 class="section-title" style="font-size:clamp(22px,3vw,30px);">Branded workwear for Burton upon Trent teams</h2>
-      <p class="section-sub" style="max-width:720px;margin-top:14px;">Polo shirts and sweatshirts suit staff who deal with customers. Fleeces, softshells and jackets cover colder days and outdoor work, and hi-vis can carry your logo for site and yard teams. We source garments at trade prices, so a single quote covers the clothing and the embroidery, or we can stitch garments you already have. A small chest logo and a large back design are quoted as different jobs, and every order is quoted in full before work starts.</p>
-      <div class="service-bullets" style="max-width:720px;margin-top:18px;">
-          <div class="service-bullet">Logo on the left or right chest, a sleeve, the back panel or a cap front</div>
-          <div class="service-bullet">No minimum order, so even one new starter can be kitted out</div>
-          <div class="service-bullet">Volume discounts from 25 items</div>
-          <div class="service-bullet">Your logo kept on file, and repeat orders remembered</div>
-      </div>
-    </div>
-    <div class="fade-in" style="margin-top:36px;">
-      <h2 class="section-title" style="font-size:clamp(22px,3vw,30px);">Getting your order to Burton upon Trent</h2>
-      <p class="section-sub" style="max-width:720px;margin-top:14px;">Everything is handled from our base in Chellaston, Derby. Send the garment, the quantity and your logo through our <a href="../#quote" style="color:var(--brg);font-weight:500;">quote form</a> or by email, and we aim to reply with a quote within 24 hours, Monday to Friday. Digitising is free for the first logo on every order, and a digital proof comes back to you before anything is stitched.</p>
-      <p class="section-sub" style="max-width:720px;margin-top:14px;">When the order is finished we ship it to your address in Burton upon Trent, or you can collect it from us in Chellaston if you prefer.</p>
-    </div>
-    <div class="fade-in" style="margin-top:36px;">
-      <h2 class="section-title" style="font-size:clamp(22px,3vw,30px);">Beyond workwear</h2>
-      <p class="section-sub" style="max-width:720px;margin-top:14px;">The same service covers <a href="../schoolwear/" style="color:var(--brg);font-weight:500;">schoolwear</a> for staff and leavers, <a href="../sports-teamwear/" style="color:var(--brg);font-weight:500;">sports and teamwear</a> for clubs, and <a href="../personalisation/" style="color:var(--brg);font-weight:500;">personalisation</a> with names, monograms and single gifts. The full garment range is on our <a href="../workwear/" style="color:var(--brg);font-weight:500;">embroidered workwear page</a>, and jobs we have done for Derby businesses are on our <a href="../embroidery-derby/" style="color:var(--brg);font-weight:500;">Derby embroidery page</a>.</p>
-    </div>
-    <div class="fade-in" style="margin-top:36px;">
-      <h2 class="section-title" style="font-size:clamp(22px,3vw,30px);">Opening hours and contact</h2>
-      <p class="section-sub" style="max-width:720px;margin-top:14px;">We are open Monday to Friday, 08:00 to 18:00, and Eaton | Embroidery is rated 5.0 on Google from 8 reviews, recorded on 23/11/2026. Call <a href="tel:07944915880" style="color:var(--brg);font-weight:500;">07944 915880</a>, email <a href="mailto:eaton.embroidery@gmail.com" style="color:var(--brg);font-weight:500;">eaton.embroidery@gmail.com</a> or use our <a href="../#quote" style="color:var(--brg);font-weight:500;">quote form</a>.</p>
-    </div>
   </div>
 </section>
-
+<section class="case">
+  <div class="container">
+    <h2 class="section-title" style="font-size:clamp(22px,3vw,30px);">Workwear for the businesses Burton is known for</h2>
+    <p class="section-sub" style="max-width:720px;margin-top:14px;">Burton upon Trent has been a brewing town for centuries. Molson Coors' brewery there dates back to 1774 and is still brewing today, the Marmite factory is on Wellington Road, and the town also has a strong logistics and manufacturing base, with large distribution sites near the A38 such as Burton Gateway. Alongside the big names are the smaller firms that supply and serve them, and local pubs, cafes and shops.</p>
+    <p class="section-sub" style="max-width:720px;margin-top:14px;">Different workplaces need different kit, so here is how our service tends to fit:</p>
+    <div class="service-bullets" style="max-width:720px;margin-top:18px;">
+      <div class="service-bullet"><span><strong>Warehouses, yards and distribution:</strong> hi-vis, fleeces and softshells for cold mornings, and a logo on the chest and the back so teams are easy to identify at a distance.</span></div>
+      <div class="service-bullet"><span><strong>Manufacturing, engineering and trade firms:</strong> sweatshirts and fleeces with a company logo, and polos for supervisors, sales staff and anyone who meets customers.</span></div>
+      <div class="service-bullet"><span><strong>Food, drink and brewing suppliers:</strong> polo shirts and sweatshirts that match your branding, with names or job titles under the logo if you want them.</span></div>
+      <div class="service-bullet"><span><strong>Pubs, bars, cafes and shops:</strong> matching polos and sweatshirts so staff are easy to spot, and caps with the logo on the front.</span></div>
+      <div class="service-bullet"><span><strong>Small contractors:</strong> a single softshell or hi-vis jacket with your logo is as welcome as an order for twenty.</span></div>
+    </div>
+    <p class="section-sub" style="max-width:720px;margin-top:14px;">None of this is a claim that we have already worked for those businesses. These are the sort of teams the service suits, and every order starts with a conversation about what you actually need.</p>
+  </div>
+</section>
+<section class="case">
+  <div class="container">
+    <h2 class="section-title" style="font-size:clamp(22px,3vw,30px);">Hi-vis and outdoor work</h2>
+    <p class="section-sub" style="max-width:720px;margin-top:14px;">Embroidery is stitched into the fabric, so unlike a printed or heat-pressed logo it cannot peel off. We have embroidered a company logo onto hi-vis workwear for a Derby insulation firm, Dysin Insulation, as well as golf polos for the same company's tournament. If your site has rules about how hi-vis garments can be branded, check them first, then tell us what you can and cannot change, and we will plan the logo position around that.</p>
+    <div class="case-grid"><figure><img src="../images/dysin-hi-vis-machine.jpg" srcset="../images/dysin-hi-vis-machine-480.jpg 480w, ../images/dysin-hi-vis-machine.jpg 941w" sizes="(max-width: 560px) 50vw, 340px" width="941" height="1000" alt="Hi-vis workwear with a company logo being embroidered on an embroidery machine at Eaton | Embroidery" loading="lazy" decoding="async"></figure></div>
+  </div>
+</section>
+<section class="case">
+  <div class="container">
+    <h2 class="section-title" style="font-size:clamp(22px,3vw,30px);">Kitting out a whole team, or just one new starter</h2>
+    <p class="section-sub" style="max-width:720px;margin-top:14px;">Many Burton employers need more than one order of kit. New starters arrive, people leave, and you want everybody to look the same.</p>
+    <div class="service-bullets" style="max-width:720px;margin-top:18px;">
+      <div class="service-bullet"><span><strong>No minimum order.</strong> One new starter can be kitted out without waiting for a bulk order.</span></div>
+      <div class="service-bullet"><span><strong>Your logo stays on file.</strong> We digitise it once, then reuse it, so adding or replacing a garment later is simple.</span></div>
+      <div class="service-bullet"><span><strong>Volume discounts from 25 items</strong> for larger orders.</span></div>
+      <div class="service-bullet"><span><strong>Repeat orders are remembered</strong>, so you do not have to start from scratch each time.</span></div>
+      <div class="service-bullet"><span><strong>Garments at trade prices, or your own.</strong> Order the garments and embroidery as one package, or send us items you already have.</span></div>
+    </div>
+    <p class="section-sub" style="max-width:720px;margin-top:14px;">Logos can go on the left or right chest, a sleeve, the back panel or the front of a cap. A small chest logo and a large back design are quoted as different jobs, and every order is quoted in full before we start, with no hidden fees.</p>
+  </div>
+</section>
+<section class="case">
+  <div class="container">
+    <h2 class="section-title" style="font-size:clamp(22px,3vw,30px);">Getting your order from Chellaston to Burton upon Trent</h2>
+    <p class="section-sub" style="max-width:720px;margin-top:14px;">Everything is handled from our base in Chellaston, Derby.</p>
+    <ol class="section-sub" style="max-width:720px;margin-top:14px;padding-left:22px;">
+      <li style="margin-bottom:8px;"><strong>Send the details.</strong> Garment type, quantity and your logo, through our <a href="../#quote" style="color:var(--brg);font-weight:500;">quote form</a> or by email.</li>
+      <li style="margin-bottom:8px;"><strong>Get a quote.</strong> We aim to reply within 24 hours, Monday to Friday.</li>
+      <li style="margin-bottom:8px;"><strong>Approve the proof.</strong> We digitise your logo, free for the first logo on every order, and send a digital proof so you can check the size, position and thread colours.</li>
+      <li style="margin-bottom:8px;"><strong>We stitch it.</strong> Garments are sourced at trade prices, or we use your own.</li>
+      <li style="margin-bottom:8px;"><strong>Shipped or collected.</strong> We ship the finished order to your address in Burton upon Trent, or you can collect it from us in Chellaston.</li>
+    </ol>
+    <p class="section-sub" style="max-width:720px;margin-top:14px;">Because the proof is digital and the quote is handled by phone, email or form, you do not need to travel to Derby to place an order.</p>
+  </div>
+</section>
+<section class="case">
+  <div class="container">
+    <h2 class="section-title" style="font-size:clamp(22px,3vw,30px);">Recent work for Derby businesses</h2>
+    <p class="section-sub" style="max-width:720px;margin-top:14px;">Our recent work includes polo shirts for the management team at Moda Interiors, hi-vis and golf polos for Dysin Insulation, and, for Mend on the Move, their client's logo embroidered onto sweat pads for upholstered gym equipment. These are Derby jobs, not Burton ones, but they show the range we handle for business customers. You can see them on our <a href="../embroidery-derby/" style="color:var(--brg);font-weight:500;">Derby embroidery page</a>.</p>
+  </div>
+</section>
+<section class="case">
+  <div class="container">
+    <h2 class="section-title" style="font-size:clamp(22px,3vw,30px);">Beyond workwear</h2>
+    <p class="section-sub" style="max-width:720px;margin-top:14px;">The same service covers <a href="../schoolwear/" style="color:var(--brg);font-weight:500;">schoolwear</a> for staff and leavers, <a href="../sports-teamwear/" style="color:var(--brg);font-weight:500;">sports and teamwear</a> for clubs, and <a href="../personalisation/" style="color:var(--brg);font-weight:500;">personalisation</a> with names, monograms and single gifts. The full garment range is on our <a href="../workwear/" style="color:var(--brg);font-weight:500;">embroidered workwear page</a>.</p>
+  </div>
+</section>
+<section class="case">
+  <div class="container">
+    <h2 class="section-title" style="font-size:clamp(22px,3vw,30px);">Frequently asked questions</h2>
+    <p class="section-sub" style="max-width:720px;margin-top:14px;"><strong style="color:var(--black);font-weight:600;">Do you have a shop in Burton upon Trent?</strong><br>No. We are based in Chellaston, Derby, and have no premises in Burton upon Trent. Orders are quoted and proofed remotely, stitched in Chellaston, then shipped to you or collected from us.</p>
+    <p class="section-sub" style="max-width:720px;margin-top:14px;"><strong style="color:var(--black);font-weight:600;">Is there a minimum order?</strong><br>No. Single items are welcome, and volume discounts apply from 25 items.</p>
+    <p class="section-sub" style="max-width:720px;margin-top:14px;"><strong style="color:var(--black);font-weight:600;">Can you embroider hi-vis clothing?</strong><br>Yes. We embroider hi-vis as well as polos, sweatshirts, fleeces, softshells and jackets. If your site has branding rules for hi-vis, tell us and we will plan the logo position around them.</p>
+    <p class="section-sub" style="max-width:720px;margin-top:14px;"><strong style="color:var(--black);font-weight:600;">Can we use garments we already have?</strong><br>Yes. Send us the garments and we will stitch your logo on, or we can supply new garments at trade prices.</p>
+    <p class="section-sub" style="max-width:720px;margin-top:14px;"><strong style="color:var(--black);font-weight:600;">Do you charge to set up our logo?</strong><br>Digitising is free for the first logo on every order. We send a digital proof before anything is stitched.</p>
+    <p class="section-sub" style="max-width:720px;margin-top:14px;"><strong style="color:var(--black);font-weight:600;">How do we get the finished order?</strong><br>We ship it to your address in Burton upon Trent, or you can collect it from us in Chellaston. Any delivery charge or timescale is confirmed in your quote.</p>
+    <p class="section-sub" style="max-width:720px;margin-top:14px;"><strong style="color:var(--black);font-weight:600;">Can you add staff names or job titles?</strong><br>Yes. Names can be embroidered through our <a href="../personalisation/" style="color:var(--brg);font-weight:500;">personalisation</a> service. Tell us which garments and where you want them.</p>
+    <p class="section-sub" style="max-width:720px;margin-top:14px;"><strong style="color:var(--black);font-weight:600;">Can you handle repeat orders for new starters?</strong><br>Yes. Your logo is kept on file and repeat orders are remembered, so a single new starter polo is as easy as a full team order.</p>
+    <p class="section-sub" style="max-width:720px;margin-top:14px;"><strong style="color:var(--black);font-weight:600;">How quickly will we get a quote?</strong><br>We aim to reply within 24 hours, Monday to Friday. We are open Monday to Friday, 08:00 to 18:00.</p>
+  </div>
+</section>
+<section class="case">
+  <div class="container">
+    <h2 class="section-title" style="font-size:clamp(22px,3vw,30px);">Reviews, opening hours and contact</h2>
+    <p class="section-sub" style="max-width:720px;margin-top:14px;">Eaton | Embroidery is rated 5.0 on Google from 8 reviews.</p>
+    <p class="section-sub" style="max-width:720px;margin-top:14px;"><strong>Get a no-obligation quote.</strong> Use our <a href="../#quote" style="color:var(--brg);font-weight:500;">quote form</a>, email <a href="mailto:eaton.embroidery@gmail.com" style="color:var(--brg);font-weight:500;">eaton.embroidery@gmail.com</a> or call <a href="tel:07944915880" style="color:var(--brg);font-weight:500;">07944 915880</a>. Open Monday to Friday, 08:00 to 18:00.</p>
+    <p class="section-sub" style="max-width:720px;margin-top:14px;">Eaton | Embroidery, Chellaston, Derby, Derbyshire</p>
+  </div>
+</section>
 <!-- ═══ HOW IT WORKS ══════════════════════════════════════════════════════════ -->
 <section class="process">
   <div class="container">
@@ -652,7 +728,7 @@
         <p>Embroidered workwear, schoolwear, sports teamwear and personalised garments. Based in Chellaston, Derby, serving Derby, Nottingham and Burton upon Trent. We supply the garments and the embroidery.</p>
       </div>
       <div class="footer-col"><h2 class="fh">Services</h2><ul><li><a href="../workwear/">Workwear</a></li><li><a href="../schoolwear/">Schoolwear</a></li><li><a href="../sports-teamwear/">Sports &amp; Teamwear</a></li><li><a href="../personalisation/">Personalisation</a></li></ul></div>
-      <div class="footer-col"><h2 class="fh">Areas we serve</h2><ul><li><a href="../embroidery-derby/">Derby</a></li><li><a href="../embroidery-derby/#areas">Nottingham</a></li><li><a href="../embroidery-derby/#areas">Burton upon Trent</a></li></ul></div>
+      <div class="footer-col"><h2 class="fh">Areas we serve</h2><ul><li><a href="../embroidery-derby/">Derby</a></li><li><a href="../embroidery-nottingham/">Nottingham</a></li><li><a href="../embroidery-burton-upon-trent/">Burton upon Trent</a></li></ul></div>
       <div class="footer-col"><h2 class="fh">Get in touch</h2><ul><li><a href="#quote">Get a quote</a></li><li><a href="mailto:eaton.embroidery@gmail.com">eaton.embroidery@gmail.com</a></li></ul></div>
     </div>
     <p class="footer-areas">Areas we cover: <a href="../embroidery-allenton/">Allenton</a>, <a href="../embroidery-nottingham/">Nottingham</a>, <a href="../embroidery-burton-upon-trent/">Burton upon Trent</a></p>
@@ -776,6 +852,10 @@
   document.addEventListener('keydown',function(e){ if(e.key==='Escape'){ var f=document.activeElement, d=f&&f.closest('.has-dropdown'); closeAll(); if(d) d.querySelector('.dd-btn').focus(); if(mm.classList.contains('open')){ setMM(false); hb.focus(); } } });
 })();
 </script>
+<div class="call-bar" role="region" aria-label="Call Eaton | Embroidery">
+  <a class="btn" href="tel:07944915880">Call now — 07944 915880</a>
+</div>
+
 
 </body>
 </html>
