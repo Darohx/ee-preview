@@ -86,6 +86,54 @@
   ]
 }
   </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Do you have a shop in Allenton?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. We are based in Chellaston, about two miles away, and we do not have a shopfront in Allenton. Orders are quoted and proofed remotely, stitched in Chellaston, then shipped or collected."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is there a minimum order?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Single items are welcome. Volume discounts apply from 25 items."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I collect my order?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Collection is available from Chellaston. We will confirm the details when your order is ready."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can you embroider clothes we already own?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Send us the garments and we will stitch your logo on, or we can supply new ones at trade prices."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you charge to set up my logo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Digitising is free for the first logo on every order. We send a digital proof before anything is stitched."
+      }
+    }
+  ]
+}
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,700;1,400&display=swap">
@@ -443,6 +491,20 @@
     }
     /* fix: footer bottom row overflowed the page at 901-1100px (existing nowrap rule) */
     @media (min-width: 901px) and (max-width: 1100px) { .footer-bottom { flex-wrap:wrap; } .footer-bottom p, .footer-bottom .footer-twr { white-space:normal; } }
+    /* FAQ accordion + job-photo captions */
+    .faq { max-width:720px; margin-top:18px; }
+    .faq details { border-bottom:1px solid var(--border, rgba(0,0,0,0.1)); }
+    .faq summary { font-family:'Inter',sans-serif; font-size:16px; font-weight:600; color:var(--black); cursor:pointer; list-style:none; display:flex; align-items:center; justify-content:space-between; gap:16px; min-height:44px; padding:14px 0; }
+    .faq summary::-webkit-details-marker, .faq summary::marker { display:none; content:''; }
+    .faq summary:focus-visible { outline:2px solid var(--brg); outline-offset:3px; border-radius:4px; }
+    .faq summary::after { content:''; width:10px; height:10px; border-right:2px solid var(--brg); border-bottom:2px solid var(--brg); transform:rotate(45deg); flex-shrink:0; transition:transform .2s; margin-top:-4px; }
+    .faq details[open] summary::after { transform:rotate(-135deg); margin-top:4px; }
+    .faq .faq-a { margin:0 0 16px; font-size:16px; color:var(--muted); line-height:1.7; }
+    .case-grid.jobs { align-items:start; }
+    .case-grid.jobs figure { aspect-ratio:auto; overflow:visible; background:transparent; border:none; border-radius:0; }
+    .case-grid.jobs .job-frame { aspect-ratio:4/5; border-radius:10px; overflow:hidden; background:#004226; border:1px solid var(--brg-border); }
+    .case-grid.jobs .job-frame img { width:100%; height:100%; object-fit:contain; display:block; }
+    .case-grid.jobs figcaption { font-size:14px; color:var(--muted); line-height:1.5; margin-top:8px; font-family:'Inter',sans-serif; }
   </style>
 </head>
 <body>
@@ -479,76 +541,63 @@
     <h1 class="section-title">Embroidery in Allenton, from Chellaston</h1>
     <p class="reviews-line" style="text-align:left;"><strong style="color:var(--brg);">★★★★★</strong> Rated 5.0 on Google by local customers</p>
     <p class="section-sub" style="max-width:720px;margin-top:14px;">Eaton | Embroidery provides embroidery for businesses, clubs and schools in Allenton, Derby, from our base in Chellaston, about two miles away. We stitch logos onto workwear, schoolwear, sports and teamwear and personalised garments, with no minimum order and a digital proof before anything is stitched.</p>
+
     <div class="hero-btns" style="margin-top:22px;"><a href="#quote" class="btn btn-primary">Get a free quote</a></div>
-    <p class="section-sub" style="max-width:720px;margin-top:14px;">We do not have a shopfront in Allenton. Your order is quoted and proofed with us remotely, stitched in Chellaston, then shipped to you or collected from us, which is a short trip from Allenton.</p>
+    <p class="section-sub" style="max-width:720px;margin-top:14px;">We do not have a shopfront in Allenton. Orders are quoted and proofed with us, stitched in Chellaston, then shipped or collected, which is a short trip from Allenton.</p>
+
   </div>
 </section>
 <section class="case">
   <div class="container">
-    <h2 class="section-title" style="font-size:clamp(22px,3vw,30px);">Why a Chellaston embroiderer suits Allenton businesses</h2>
-    <p class="section-sub" style="max-width:720px;margin-top:14px;">Allenton sits about three miles south of Derby city centre, between Osmaston, Alvaston and Shelton Lock, and Chellaston is the next stop south. That makes us the nearest embroidery service for a lot of Allenton, rather than a firm across the city or a national supplier you never meet.</p>
-    <p class="section-sub" style="max-width:720px;margin-top:14px;">In practice, you can ask questions before you commit, see the proof before anything is stitched, and collect finished kit from us in Chellaston if that is quicker than waiting for a parcel.</p>
-  </div>
-</section>
-<section class="case">
-  <div class="container">
-    <h2 class="section-title" style="font-size:clamp(22px,3vw,30px);">Who we embroider for around Allenton</h2>
-    <p class="section-sub" style="max-width:720px;margin-top:14px;">Allenton has one of the larger suburban shopping areas in Derby, with a market on Osmaston Road on Fridays and Saturdays. Shops, salons, barbers, cafes, takeaways and market traders all have staff who are better presented, and easier to spot, in matching kit. A polo shirt or sweatshirt with a small chest logo is usually all it takes.</p>
-    <p class="section-sub" style="max-width:720px;margin-top:14px;">Just beyond the shops, the area has working units and trade premises. Osmaston Park Industrial Estate is close by, and the Ascot Drive area has workshops and trade units. Garages, builders, electricians, joiners and small manufacturers need something tougher: fleeces and softshells for cold mornings, jackets for outdoor work and hi-vis for sites and yards.</p>
-    <p class="section-sub" style="max-width:720px;margin-top:14px;">Clubs and schools are part of the picture too. Local football, boxing, martial arts and community groups can have training tops and hoodies with the club crest, and schools can have staff polos and leavers' hoodies. Single items are welcome, so a new starter or one replacement hoodie is not a problem.</p>
+    <h2 class="section-title" style="font-size:clamp(22px,3vw,30px);">Why Chellaston works for Allenton</h2>
+    <p class="section-sub" style="max-width:720px;margin-top:14px;">Allenton sits about three miles south of Derby city centre, between Osmaston, Alvaston and Shelton Lock, and Chellaston is the next stop south. That makes us the nearest embroidery service for a lot of Allenton, rather than a firm across the city.</p>
   </div>
 </section>
 <section class="case">
   <div class="container">
     <h2 class="section-title" style="font-size:clamp(22px,3vw,30px);">Local work: Custom Clothing Derby, Ascot Drive</h2>
-    <p class="section-sub" style="max-width:720px;margin-top:14px;">We are the embroidery partner for Custom Clothing Derby, which is based on Ascot Drive in Allenton. Their navy and orange logo, shown on this page, is one of the designs we have stitched for them. It is a good example of how we work with a local firm: the logo is digitised once, kept on file, and used again each time they need more.</p>
-    <div class="case-grid"><figure><img src="../images/custom-clothing-derby-logo-embroidered-allenton.jpg" srcset="../images/custom-clothing-derby-logo-embroidered-allenton-480.jpg 480w, ../images/custom-clothing-derby-logo-embroidered-allenton.jpg 543w" sizes="(max-width: 560px) 50vw, 340px" width="543" height="598" alt="Embroidery Allenton: Custom Clothing Derby logo in navy and orange, with a heat press and a needle, embroidered by Eaton | Embroidery" loading="lazy" decoding="async"></figure></div>
-    <p class="section-sub" style="max-width:720px;margin-top:14px;">More of our work for Derby businesses, including hi-vis and polo shirts, is on our <a href="../embroidery-derby/" style="color:var(--brg);font-weight:500;">Derby embroidery page</a>.</p>
+    <p class="section-sub" style="max-width:720px;margin-top:14px;">We are the embroidery partner for Custom Clothing Derby, which is based on Ascot Drive in Allenton. Their navy and orange logo, shown here, is one of the designs we have stitched for them.</p>
+    <div class="case-grid jobs"><figure><div class="job-frame"><img src="../images/custom-clothing-derby-logo-embroidered-allenton.jpg" srcset="../images/custom-clothing-derby-logo-embroidered-allenton-480.jpg 480w, ../images/custom-clothing-derby-logo-embroidered-allenton.jpg 543w" sizes="(max-width: 560px) 50vw, 340px" width="543" height="598" alt="Embroidery Allenton: Custom Clothing Derby logo in navy and orange, with a heat press and a needle, embroidered by Eaton | Embroidery" loading="lazy" decoding="async"></div><figcaption>Custom Clothing Derby logo, embroidered by Eaton | Embroidery.</figcaption></figure></div>
+    <p class="section-sub" style="max-width:720px;margin-top:14px;">The same service covers neighbouring Alvaston, Osmaston and Sinfin.</p>
   </div>
 </section>
 <section class="case">
   <div class="container">
     <h2 class="section-title" style="font-size:clamp(22px,3vw,30px);">What we stitch</h2>
-    <p class="section-sub" style="max-width:720px;margin-top:14px;">We embroider polo shirts, sweatshirts, fleeces, hoodies, softshells, jackets and hi-vis. You can order the garments and the embroidery together, with garments sourced at trade prices, or send us items you already own.</p>
-    <p class="section-sub" style="max-width:720px;margin-top:14px;">Logos can go on the left or right chest, a sleeve, the back panel or the front of a cap. A few rules of thumb we use when we plan a job:</p>
     <div class="service-bullets" style="max-width:720px;margin-top:18px;">
-      <div class="service-bullet"><span><strong>Customer-facing staff:</strong> a small left-chest logo looks neat and reads at conversation distance.</span></div>
-      <div class="service-bullet"><span><strong>Outdoor and site work:</strong> a larger back design is easier to read from further away, and a chest logo can sit on the front as well.</span></div>
-      <div class="service-bullet"><span><strong>Whole-team kit:</strong> pick one logo position for everybody, and add names or job titles on the sleeve or under the logo if you want them.</span></div>
+      <div class="service-bullet"><span>Polo shirts, sweatshirts, fleeces, hoodies, softshells, jackets and hi-vis</span></div>
+      <div class="service-bullet"><span>No minimum order, with volume discounts from 25 items</span></div>
+      <div class="service-bullet"><span>Your logo kept on file for repeat orders</span></div>
+      <div class="service-bullet"><span>Garments at trade prices, or we stitch ones you already have</span></div>
     </div>
-    <p class="section-sub" style="max-width:720px;margin-top:14px;">A small chest logo and a large back design are quoted as different jobs, and every order is quoted in full before we start, with no hidden fees. There is no minimum order. Volume discounts apply from 25 items, and repeat orders are remembered, so topping up kit later is straightforward. Our full range is on the <a href="../workwear/" style="color:var(--brg);font-weight:500;">embroidered workwear page</a>.</p>
-  </div>
-</section>
-<section class="case">
-  <div class="container">
-    <h2 class="section-title" style="font-size:clamp(22px,3vw,30px);">How an order works, step by step</h2>
-    <ol class="section-sub" style="max-width:720px;margin-top:14px;padding-left:22px;">
-      <li style="margin-bottom:8px;"><strong>Tell us what you need.</strong> Send the garment type, your logo and the quantity through our <a href="../#quote" style="color:var(--brg);font-weight:500;">quote form</a>, or email or ring us.</li>
-      <li style="margin-bottom:8px;"><strong>Get your quote.</strong> We aim to reply within 24 hours, Monday to Friday, with the full price and no hidden fees.</li>
-      <li style="margin-bottom:8px;"><strong>Approve the proof.</strong> We digitise your logo, which is free for the first logo on every order, and send a digital proof so you can check the size, position and thread colours.</li>
-      <li style="margin-bottom:8px;"><strong>We stitch it in Chellaston.</strong> Garments are sourced at trade prices, or we use yours.</li>
-      <li style="margin-bottom:8px;"><strong>Collect or receive.</strong> Collect from us in Chellaston, or we ship it to you.</li>
-    </ol>
-  </div>
-</section>
-<section class="case">
-  <div class="container">
-    <h2 class="section-title" style="font-size:clamp(22px,3vw,30px);">Also covering Alvaston, Osmaston and Sinfin</h2>
-    <p class="section-sub" style="max-width:720px;margin-top:14px;">The same service covers the neighbouring areas. Alvaston is just to the east, along the A6. Osmaston lies to the north, and Sinfin to the west, with the Infinity Park business area about two miles from our base. Whether you are a business on one of those estates, a club in a community hall or a school, the process is the same as for Allenton.</p>
+    <p class="section-sub" style="max-width:720px;margin-top:14px;">The full range is on our <a href="../workwear/" style="color:var(--brg);font-weight:500;">embroidered workwear page</a>.</p>
   </div>
 </section>
 <section class="case">
   <div class="container">
     <h2 class="section-title" style="font-size:clamp(22px,3vw,30px);">Frequently asked questions</h2>
-    <p class="section-sub" style="max-width:720px;margin-top:14px;"><strong style="color:var(--black);font-weight:600;">Do you have a shop in Allenton?</strong><br>No. We are based in Chellaston, about two miles away, and we do not have a shopfront in Allenton. Orders are quoted and proofed remotely, stitched in Chellaston, then shipped or collected.</p>
-    <p class="section-sub" style="max-width:720px;margin-top:14px;"><strong style="color:var(--black);font-weight:600;">Is there a minimum order?</strong><br>No. Single items are welcome, so one polo for a new starter is fine. Volume discounts apply from 25 items.</p>
-    <p class="section-sub" style="max-width:720px;margin-top:14px;"><strong style="color:var(--black);font-weight:600;">Can I collect my order instead of having it posted?</strong><br>Yes. Local collection is available from Chellaston. We will confirm the collection details when your order is ready.</p>
-    <p class="section-sub" style="max-width:720px;margin-top:14px;"><strong style="color:var(--black);font-weight:600;">Can you embroider clothes we already own?</strong><br>Yes. Send us the garments and we will stitch your logo on, or we can supply new ones at trade prices.</p>
-    <p class="section-sub" style="max-width:720px;margin-top:14px;"><strong style="color:var(--black);font-weight:600;">Do you charge to set up my logo?</strong><br>Digitising is free for the first logo on every order. We send you a digital proof before anything is stitched.</p>
-    <p class="section-sub" style="max-width:720px;margin-top:14px;"><strong style="color:var(--black);font-weight:600;">How much will it cost?</strong><br>It depends on the garment, the quantity, the size of the logo and how many positions you want. A small chest logo and a large back design are quoted separately, and you see the full quote before any work starts.</p>
-    <p class="section-sub" style="max-width:720px;margin-top:14px;"><strong style="color:var(--black);font-weight:600;">How soon can I get a quote?</strong><br>We aim to reply within 24 hours, Monday to Friday. We are open Monday to Friday, 08:00 to 18:00.</p>
-    <p class="section-sub" style="max-width:720px;margin-top:14px;"><strong style="color:var(--black);font-weight:600;">Can you do kit for a club or school in Allenton?</strong><br>Yes. Our <a href="../sports-teamwear/" style="color:var(--brg);font-weight:500;">sports and teamwear</a> and <a href="../schoolwear/" style="color:var(--brg);font-weight:500;">schoolwear</a> services cover training wear, club hoodies, staff uniforms and leavers' hoodies.</p>
-    <p class="section-sub" style="max-width:720px;margin-top:14px;"><strong style="color:var(--black);font-weight:600;">Can you add names to the garments?</strong><br>Yes. Names and monograms are available through our <a href="../personalisation/" style="color:var(--brg);font-weight:500;">personalisation</a> service.</p>
+    <div class="faq">
+      <details>
+        <summary>Do you have a shop in Allenton?</summary>
+        <p class="faq-a">No. We are based in Chellaston, about two miles away, and we do not have a shopfront in Allenton. Orders are quoted and proofed remotely, stitched in Chellaston, then shipped or collected.</p>
+      </details>
+      <details>
+        <summary>Is there a minimum order?</summary>
+        <p class="faq-a">No. Single items are welcome. Volume discounts apply from 25 items.</p>
+      </details>
+      <details>
+        <summary>Can I collect my order?</summary>
+        <p class="faq-a">Yes. Collection is available from Chellaston. We will confirm the details when your order is ready.</p>
+      </details>
+      <details>
+        <summary>Can you embroider clothes we already own?</summary>
+        <p class="faq-a">Yes. Send us the garments and we will stitch your logo on, or we can supply new ones at trade prices.</p>
+      </details>
+      <details>
+        <summary>Do you charge to set up my logo?</summary>
+        <p class="faq-a">Digitising is free for the first logo on every order. We send a digital proof before anything is stitched.</p>
+      </details>
+    </div>
   </div>
 </section>
 <section class="case">
