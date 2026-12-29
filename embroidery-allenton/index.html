@@ -505,6 +505,11 @@
     .case-grid.jobs .job-frame { aspect-ratio:4/5; border-radius:10px; overflow:hidden; background:#004226; border:1px solid var(--brg-border); }
     .case-grid.jobs .job-frame img { width:100%; height:100%; object-fit:contain; display:block; }
     .case-grid.jobs figcaption { font-size:14px; color:var(--muted); line-height:1.5; margin-top:8px; font-family:'Inter',sans-serif; }
+    .footer-legal { display:inline-flex; gap:14px; margin-left:10px; }
+    .footer-legal a { color:rgba(255,255,255,0.7); display:inline-block; padding:12px 0; margin:-12px 0; }
+    .footer-legal a:hover { color:#fff; }
+    .footer-bottom { flex-wrap:wrap; }
+    @media (min-width: 901px) { .footer-bottom .footer-twr { margin-left:auto; } }
   </style>
 </head>
 <body>
@@ -558,7 +563,7 @@
     <h2 class="section-title" style="font-size:clamp(22px,3vw,30px);">Local work: Custom Clothing Derby, Ascot Drive</h2>
     <p class="section-sub" style="max-width:720px;margin-top:14px;">We are the embroidery partner for Custom Clothing Derby, which is based on Ascot Drive in Allenton. Their navy and orange logo, shown here, is one of the designs we have stitched for them.</p>
     <div class="case-grid jobs"><figure><div class="job-frame"><img src="../images/custom-clothing-derby-logo-embroidered-allenton.jpg" srcset="../images/custom-clothing-derby-logo-embroidered-allenton-480.jpg 480w, ../images/custom-clothing-derby-logo-embroidered-allenton.jpg 543w" sizes="(max-width: 560px) 50vw, 340px" width="543" height="598" alt="Embroidery Allenton: Custom Clothing Derby logo in navy and orange, with a heat press and a needle, embroidered by Eaton | Embroidery" loading="lazy" decoding="async"></div><figcaption>Custom Clothing Derby logo, embroidered by Eaton | Embroidery.</figcaption></figure></div>
-    <p class="section-sub" style="max-width:720px;margin-top:14px;">The same service covers neighbouring Alvaston, Osmaston and Sinfin.</p>
+    <p class="section-sub" style="max-width:720px;margin-top:14px;">The same service covers neighbouring Alvaston, Osmaston and Sinfin. See recent jobs on our <a href="../embroidery-derby/" style="color:var(--brg);font-weight:500;">embroidery in Derby page</a>. Elsewhere in Derby, we cover <a href="../embroidery-oakwood/" style="color:var(--brg);font-weight:500;">embroidery in Oakwood</a> and <a href="../embroidery-chaddesden/" style="color:var(--brg);font-weight:500;">embroidery in Chaddesden</a>.</p>
   </div>
 </section>
 <section class="case">
@@ -741,6 +746,22 @@
               <textarea id="fno" placeholder="Garment type, colours, logo details, deadline, town/area..."></textarea>
             </div>
           </div>
+          <div class="form-row full">
+            <div class="form-field">
+              <label class="form-label" for="fh">How did you hear about us? <span style="font-weight:400;">(optional)</span></label>
+              <select id="fh">
+                <option value="">Select...</option>
+                <option>Google search</option>
+                <option>Google Maps or Google Business Profile</option>
+                <option>ChatGPT, Gemini, or another AI assistant</option>
+                <option>A recommendation (friend, colleague or another business)</option>
+                <option>I've used Eaton | Embroidery before</option>
+                <option>Social media</option>
+                <option>Other</option>
+              </select>
+              <p class="form-help" style="font-size:13px;color:var(--muted);margin-top:6px;">This just helps us understand what is working. It does not change your quote.</p>
+            </div>
+          </div>
           <div class="form-consent">
             <input type="checkbox" id="fc">
             <label for="fc">I agree to Eaton Embroidery using my details to respond to this enquiry. We will never share your data with third parties.</label>
@@ -771,7 +792,7 @@
       <div class="footer-col"><h2 class="fh">Areas we serve</h2><ul><li><a href="../embroidery-derby/">Derby</a></li><li><a href="../embroidery-nottingham/">Nottingham</a></li><li><a href="../embroidery-burton-upon-trent/">Burton upon Trent</a></li></ul></div>
       <div class="footer-col"><h2 class="fh">Get in touch</h2><ul><li><a href="#quote">Get a quote</a></li><li><a href="mailto:eaton.embroidery@gmail.com">eaton.embroidery@gmail.com</a></li></ul></div>
     </div>
-    <p class="footer-areas">Areas we cover: <a href="../embroidery-allenton/">Allenton</a>, <a href="../embroidery-nottingham/">Nottingham</a>, <a href="../embroidery-burton-upon-trent/">Burton upon Trent</a></p>
+    <p class="footer-areas">Areas we cover: <a href="../embroidery-allenton/">Allenton</a>, <a href="../embroidery-nottingham/">Nottingham</a>, <a href="../embroidery-burton-upon-trent/">Burton upon Trent</a>, <a href="../embroidery-oakwood/">Oakwood</a>, <a href="../embroidery-chaddesden/">Chaddesden</a></p>
     <!-- ═══ NAP — Name Address Phone (important for local SEO / GBP matching) ═══ -->
     <div style="margin-top:32px;padding-top:24px;border-top:1px solid rgba(255,255,255,0.08);">
       <p style="font-size:11px;font-weight:500;letter-spacing:1.5px;text-transform:uppercase;color:rgba(255,255,255,0.65);margin-bottom:12px;">Contact</p>
@@ -789,7 +810,7 @@
       <a href="https://www.instagram.com/eaton.embroidery/" target="_blank" rel="noopener noreferrer" aria-label="Eaton Embroidery on Instagram" style="width:36px;height:36px;border-radius:8px;background:rgba(255,255,255,0.12);display:flex;align-items:center;justify-content:center;" onmouseover="this.style.background='rgba(255,255,255,0.25)'" onmouseout="this.style.background='rgba(255,255,255,0.12)'"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" style="width:18px;height:18px;fill:#fff;"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></a>
     </div>
     <div class="footer-bottom">
-      <p>&copy; 2026 Eaton Embroidery. All rights reserved.</p>
+      <p>&copy; 2026 Eaton Embroidery. All rights reserved. <span class="footer-legal"><a href="../privacy/">Privacy</a> <a href="../terms/">Terms</a></span></p>
       <p>Embroidered workwear, schoolwear, teamwear &amp; personalisation in Derby</p>
       <a class="footer-twr" href="https://twresults.com"><span>Website and SEO by</span> <strong><span class="twr-tw">TW</span> <span class="twr-r">| Results</span></strong></a>
     </div>
@@ -834,6 +855,7 @@
     var ph    = document.getElementById('fp').value || 'Not provided';
     var sup   = document.getElementById('fg').value || 'Not specified';
     var notes = document.getElementById('fno').value || 'None';
+    var heard = document.getElementById('fh').value || 'Not answered';
 
     var subj = 'Quote Request ' + currentRef + ' - ' + s;
     var body =
@@ -846,7 +868,8 @@
       'SERVICE: ' + s + '\n' +
       'QUANTITY: ' + qty + '\n' +
       'GARMENTS NEEDED: ' + sup + '\n\n' +
-      'NOTES:\n' + notes;
+      'NOTES:\n' + notes + '\n\n' +
+      'HEARD ABOUT US: ' + heard;
 
     window.location.href =
       'mailto:eaton.embroidery@gmail.com' +
