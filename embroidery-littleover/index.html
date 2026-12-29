@@ -614,12 +614,12 @@
     .form-consent label a:hover { text-decoration-thickness:2px; }
     .littleover-media { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:18px; align-items:start; margin-top:28px; }
     .littleover-media figure { margin:0; min-width:0; }
-    .littleover-media .job-frame { border-radius:10px; overflow:hidden; background:transparent; border:1px solid var(--brg-border); }
-    .littleover-media .hoodie-frame { aspect-ratio:1035/1189; }
-    .littleover-media .uniform-frame { aspect-ratio:922/776; }
-    .littleover-media .video-frame { aspect-ratio:576/1024; }
+    .littleover-media .job-frame { aspect-ratio:4/5; border-radius:10px; overflow:hidden; background:#004226; border:1px solid var(--brg-border); }
     .littleover-media .job-frame img, .littleover-media .job-frame video { width:100%; height:100%; object-fit:contain; display:block; }
+    .littleover-media .video-frame video { object-fit:cover; object-position:center top; }
     @media (max-width:900px) {
+      .littleover-media .hoodie-frame { aspect-ratio:1035/1189; }
+      .littleover-media .uniform-frame { aspect-ratio:922/776; }
       .littleover-media { grid-template-columns:minmax(0,1fr); gap:24px; }
       .littleover-media figure { width:100%; max-width:420px; margin:0 auto; }
     }
@@ -681,9 +681,8 @@
 
 <section class="case b-story" id="littleover-taekwon-do">
   <div class="container">
-    <h2 class="section-title" style="font-size:clamp(22px,3vw,30px);">Club kit for Littleover Taekwon-do</h2>
+    <h2 class="section-title" style="font-size:clamp(22px,3vw,30px);">Club kit for Littleover <span style="white-space:nowrap;">Taekwon-do</span></h2>
     <p class="section-sub" style="max-width:720px;margin-top:14px;">Littleover Taekwon-do is one of the clubs we have embroidered for. We stitched the club badge onto black zip hoodies, and a black Taekwon-do uniform carries the same badge alongside an embroidered name.</p>
-    <p class="section-sub" style="max-width:720px;margin-top:14px;">The video shows the badge being stitched onto black fabric.</p>
     <div class="grid3 job-media littleover-media">
       <figure>
         <div class="job-frame hoodie-frame"><img src="../images/littleover-taekwon-do-zip-hoodie-club-badge.jpg" srcset="../images/littleover-taekwon-do-zip-hoodie-club-badge-480.jpg 480w, ../images/littleover-taekwon-do-zip-hoodie-club-badge.jpg 1035w" sizes="(max-width: 900px) calc(100vw - 48px), 340px" width="1035" height="1189" alt="Black zip hoodie with the Littleover Taekwon-do club badge embroidered on the chest, club badge embroidery in Littleover, Derby" loading="lazy" decoding="async"></div>
