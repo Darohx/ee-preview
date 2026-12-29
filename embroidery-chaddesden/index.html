@@ -555,7 +555,15 @@
     .footer-legal a { color:rgba(255,255,255,0.7); display:inline-block; padding:12px 0; margin:-12px 0; }
     .footer-legal a:hover { color:#fff; }
     .footer-bottom { flex-wrap:wrap; }
-    @media (min-width: 901px) { .footer-bottom .footer-twr { margin-left:auto; } }
+    @media (max-width: 900px) { .footer-bottom .footer-legal { display:flex; margin-left:0; } }
+    @media (min-width: 901px) {
+      .footer-bottom { flex-wrap:wrap; align-items:center; justify-content:space-between; gap:6px 16px; }
+      .footer-bottom .footer-legal { display:flex; margin:2px 0 0; }
+      .footer-bottom .footer-twr { margin-left:auto; }
+    }
+    @media (min-width: 901px) and (max-width: 1020px) {
+      .footer-bottom > p:nth-child(2) { flex:1 1 220px; }
+    }
   </style>
 </head>
 <body>

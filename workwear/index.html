@@ -483,7 +483,16 @@
     .footer-legal a { color:rgba(255,255,255,0.7); display:inline-block; padding:12px 0; margin:-12px 0; }
     .footer-legal a:hover { color:#fff; }
     .footer-bottom { flex-wrap:wrap; }
-    @media (min-width: 901px) { .footer-bottom .footer-twr { margin-left:auto; } }
+    @media (max-width: 900px) { .footer-bottom .footer-legal { display:flex; margin-left:0; } }
+    @media (min-width: 901px) {
+      .footer-bottom { flex-wrap:wrap; align-items:center; justify-content:space-between; gap:6px 16px; }
+      .footer-bottom .footer-legal { display:flex; margin:2px 0 0; }
+      .footer-bottom .footer-twr { margin-left:auto; }
+    }
+    @media (min-width: 901px) and (max-width: 1020px) {
+      .footer-bottom > p:nth-child(2) { flex:1 1 220px; }
+    }
+    @media (max-width: 560px) { .case-grid.jobs.workwear-job { grid-template-columns:minmax(0,1fr); } }
   </style>
 </head>
 <body>
@@ -544,8 +553,8 @@
   <div class="container">
     <h2 class="section-title" style="font-size:clamp(22px,3vw,30px);">Recent workwear</h2>
     <p class="section-sub" style="max-width:720px;margin-top:14px;">Recent workwear jobs include hi-vis and polos for Dysin Insulation, and polo shirts for the Moda Interiors management team. <a href="../embroidery-derby/" style="color:var(--brg);font-weight:500;">See our Derby jobs</a>.</p>
-    <div class="case-grid jobs">
-      <figure><div class="job-frame"><img src="../images/moda-interiors-polo.jpg" srcset="../images/moda-interiors-polo-480.jpg 480w, ../images/moda-interiors-polo.jpg 800w" sizes="(max-width: 560px) 50vw, 340px" width="800" height="1000" alt="Embroidered polo shirt for the Moda Interiors management team, Derby" loading="lazy" decoding="async"></div><figcaption>Polo shirt embroidered for the Moda Interiors management team.</figcaption></figure>
+    <div class="case-grid jobs workwear-job">
+      <figure><div class="job-frame"><img src="../images/moda-interiors-polo.jpg" srcset="../images/moda-interiors-polo-480.jpg 480w, ../images/moda-interiors-polo.jpg 800w" sizes="(max-width: 560px) calc(100vw - 48px), 340px" width="800" height="1000" alt="Embroidered polo shirt for the Moda Interiors management team, Derby" loading="lazy" decoding="async"></div><figcaption>Polo shirt embroidered for the Moda Interiors management team.</figcaption></figure>
     </div>
   </div>
 </section>
