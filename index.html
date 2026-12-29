@@ -456,6 +456,8 @@
     @media (min-width: 901px) and (max-width: 1020px) {
       .footer-bottom > p:nth-child(2) { flex:1 1 220px; }
     }
+    .form-consent label a { color:var(--brg); text-decoration:underline; text-underline-offset:2px; font-weight:600; }
+    .form-consent label a:hover { text-decoration-thickness:2px; }
   </style>
 </head>
 <body>
@@ -719,7 +721,7 @@
           </div>
           <div class="form-consent">
             <input type="checkbox" id="fc">
-            <label for="fc">I agree to Eaton Embroidery using my details to respond to this enquiry. We will never share your data with third parties.</label>
+            <label for="fc">I agree to Eaton | Embroidery using my details to respond to this enquiry. See our <a href="privacy/">privacy notice</a>.</label>
           </div>
           <button class="btn btn-primary" style="width:100%;text-align:center;justify-content:center;" onclick="submitForm()">Send quote request →</button>
           <p style="font-size:14px;color:var(--muted);margin-top:10px;">We aim to respond within 24 hours, Monday to Friday.</p>
